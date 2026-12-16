@@ -22,7 +22,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$3,174",
     total: "$34,087",
-    img: "/theme_usa_program_site/static/src/img/universities/ucf-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/ucf-hero.jpg"
   },
   {
     id: "utsa",
@@ -42,7 +42,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$3,600",
     total: "$40,542",
-    img: "/theme_usa_program_site/static/src/img/universities/utsa-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/utsa-hero.jpg"
   },
   {
     id: "mst",
@@ -62,7 +62,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$6,123",
     total: "$40,259",
-    img: "/theme_usa_program_site/static/src/img/universities/mst-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/mst-hero.jpg"
   },
   {
     id: "uis",
@@ -82,7 +82,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$3,000",
     total: "$37,193",
-    img: "/theme_usa_program_site/static/src/img/universities/uis-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/uis-hero.jpg"
   },
   {
     id: "fiu",
@@ -102,7 +102,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$3,612",
     total: "$40,936",
-    img: "/theme_usa_program_site/static/src/img/universities/fiu-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/fiu-hero.jpg"
   },
   {
     id: "uwyo",
@@ -122,7 +122,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,100",
     other: "$3,320",
     total: "$41,560",
-    img: "/theme_usa_program_site/static/src/img/universities/uwyo-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/uwyo-hero.jpg"
   },
   {
     id: "lsu",
@@ -142,7 +142,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$4,400",
     total: "$47,761",
-    img: "/theme_usa_program_site/static/src/img/universities/lsu-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/lsu-hero.jpg"
   },
   {
     id: "unr",
@@ -162,7 +162,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$3,400",
     other: "$1,954",
     total: "$48,054",
-    img: "/theme_usa_program_site/static/src/img/universities/unr-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/unr-hero.jpg"
   },
   {
     id: "uic",
@@ -182,7 +182,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$4,416",
     total: "$59,653",
-    img: "/theme_usa_program_site/static/src/img/universities/uic-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/uic-hero.jpg"
   },
   {
     id: "utah",
@@ -202,7 +202,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,100",
     other: "$2,168",
     total: "$55,758",
-    img: "/theme_usa_program_site/static/src/img/universities/utah-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/utah-hero.jpg"
   },
   {
     id: "auburn",
@@ -222,7 +222,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$2,264",
     total: "$58,216",
-    img: "/theme_usa_program_site/static/src/img/universities/auburn-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/auburn-hero.jpg"
   },
   {
     id: "umb",
@@ -242,7 +242,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$3,492",
     other: "$2,834",
     total: "$72,099",
-    img: "/theme_usa_program_site/static/src/img/universities/umb-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/umb-hero.jpg"
   },
   {
     id: "acla",
@@ -262,7 +262,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$3,600",
     total: "$76,750",
-    img: "/theme_usa_program_site/static/src/img/universities/acla-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/acla-hero.jpg"
   },
   {
     id: "adelphi",
@@ -282,7 +282,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$1,700",
     total: "$74,736",
-    img: "/theme_usa_program_site/static/src/img/universities/adelphi-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/adelphi-hero.jpg"
   },
   {
     id: "dayton",
@@ -302,7 +302,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$2,174",
     total: "$75,419",
-    img: "/theme_usa_program_site/static/src/img/universities/dayton-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/dayton-hero.jpg"
   },
   {
     id: "gonzaga",
@@ -322,7 +322,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,100",
     other: "$1,465",
     total: "$78,030",
-    img: "/theme_usa_program_site/static/src/img/universities/gonzaga-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/gonzaga-hero.jpg"
   },
   {
     id: "seattle",
@@ -342,7 +342,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,100",
     other: "$4,323",
     total: "$87,255",
-    img: "/theme_usa_program_site/static/src/img/universities/seattle-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/seattle-hero.jpg"
   },
   {
     id: "acdc",
@@ -362,7 +362,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,500",
     other: "$2,312",
     total: "$95,850",
-    img: "/theme_usa_program_site/static/src/img/universities/acdc-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/acdc-hero.jpg"
   },
   {
     id: "au",
@@ -382,7 +382,7 @@ window.USA_UNIVERSITIES = [
     insurance: "$2,759",
     other: "$1,111",
     total: "$95,434",
-    img: "/theme_usa_program_site/static/src/img/universities/au-hero.jpg"
+    img: "/theme_usa_program/static/src/img/universities/au-hero.jpg"
   },
   {
     id: "depaul",
@@ -402,7 +402,7 @@ window.USA_UNIVERSITIES = [
     insurance: "Confirm with advisor",
     other: "Confirm with advisor",
     total: "Contact for estimate",
-    img: "/theme_usa_program_site/static/src/img/student-studying.jpg"
+    img: "/theme_usa_program/static/src/img/student-studying.jpg"
   }
 ];
 
@@ -538,7 +538,7 @@ const keyFields=s=>{const f=s.split(' · '),rest=f.slice(2);return f.slice(0,2).
 // DePaul has no logo in the source PDF, so it gets a text tile.
 const schoolLogo=u=>u.id==='depaul'
  ?'<div class="uni-logo text">DEPAUL</div>'
- :`<div class="uni-logo"><img src="/theme_usa_program_site/static/src/img/universities/logos/${u.id}.png" alt="${u.name} logo"></div>`;
+ :`<div class="uni-logo"><img src="/theme_usa_program/static/src/img/universities/logos/${u.id}.png" alt="${u.name} logo"></div>`;
 let compareIds=[];
 function renderChooseUniversities(){
  const cards=document.getElementById('cards');
@@ -664,7 +664,7 @@ if (document.querySelector('.usp-find-scholarships #results')) {
 // DePaul has no logo in the source PDF, so it keeps the text mark.
 const schoolMark = s => s.uni==="depaul"
  ? `<span class="card-image-mark">${s.mark}</span>`
- : `<span class="card-image-mark has-logo"><img src="/theme_usa_program_site/static/src/img/universities/logos/${s.uni}.png" alt="${s.university} logo"></span>`;
+ : `<span class="card-image-mark has-logo"><img src="/theme_usa_program/static/src/img/universities/logos/${s.uni}.png" alt="${s.university} logo"></span>`;
 const $ = id => document.getElementById(id);
 let selected = [];
 const filters = ["universityFilter","locationFilter","levelFilter","fieldFilter","typeFilter","amountFilter","deadlineFilter"];
