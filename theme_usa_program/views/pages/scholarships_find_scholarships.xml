@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="scholarships_find_scholarships" name="Scholarship Finder | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-find-scholarships"><section class="hero">
+  <div class="usp-container">
+    <p class="eyebrow">Find your opportunity</p>
+    <h1>Find Scholarships That Fit Your Future</h1>
+    <p class="usp-lead">Explore scholarship opportunities from universities across the United States. Compare awards, review eligibility requirements, and discover financial support that matches your academic goals.</p>
+    <div class="hero-points"><span>Explore awards from multiple universities</span><span>Compare scholarship details</span><span>Plan your next step</span></div>
+  </div>
+</section>
+
+<div class="usp-main usp-container">
+  <section class="search-panel" aria-label="Scholarship search and filters">
+    <div class="search-top">
+      <div class="search-wrap"><input id="searchInput" type="search" placeholder="Search by scholarship name or university..." aria-label="Search scholarships"/></div>
+      <button class="btn-outline" id="resetBtn">Reset filters</button>
+    </div>
+    <div class="filters">
+      <div class="filter"><label for="universityFilter">UNIVERSITY</label><select id="universityFilter"><option value="">All universities</option></select></div>
+      <div class="filter"><label for="locationFilter">LOCATION</label><select id="locationFilter"><option value="">All states</option></select></div>
+      <div class="filter"><label for="levelFilter">STUDY LEVEL</label><select id="levelFilter"><option value="">All study levels</option><option>Undergraduate</option><option>Graduate</option></select></div>
+      <div class="filter"><label for="fieldFilter">ACADEMIC FIELD</label><select id="fieldFilter"><option value="">All fields</option><option>Business</option><option>Engineering</option><option>Computer Science</option><option>Arts &amp; Humanities</option><option>Education</option></select></div>
+      <div class="filter"><label for="typeFilter">SCHOLARSHIP TYPE</label><select id="typeFilter"><option value="">All types</option><option>Merit-based</option><option>Need-based</option><option>Departmental</option></select></div>
+    </div>
+    <div class="filters" style="grid-template-columns:repeat(5,1fr);margin-top:12px">
+      <div class="filter"><label for="amountFilter">AWARD AMOUNT</label><select id="amountFilter"><option value="">Any amount</option><option value="5000">Under $5,000</option><option value="10000">$5,000 – $10,000</option><option value="20000">$10,000 – $20,000</option><option value="20001">$20,000+</option></select></div>
+      <div class="filter"><label for="deadlineFilter">DEADLINE STATUS</label><select id="deadlineFilter"><option value="">All deadlines</option><option>Open</option><option>Upcoming</option></select></div>
+      <div class="filter" style="grid-column:span 3;display:flex;align-items:end;color:#8191a5;font-size:12px">Tip: combine filters to narrow your search. Scholarship criteria vary by university.</div>
+    </div>
+  </section>
+
+  <div class="results-head">
+    <div><h2>Scholarship Opportunities</h2><p><span id="resultCount">20</span> opportunities found · Explore options from participating universities</p></div>
+    <div class="sort"><label for="sortSelect">Sort by</label><select id="sortSelect"><option value="featured">Recommended</option><option value="high">Award: High to Low</option><option value="low">Award: Low to High</option><option value="name">Scholarship Name</option></select></div>
+  </div>
+
+  <section class="results-layout" id="results"/>
+  <p class="disclaimer">Demo content for layout preview only. Scholarship names, award amounts, eligibility, deadlines, and availability must be verified against each university’s official source before publication.</p>
+
+  <section class="cta" id="consultation">
+    <div><h2>Not Sure Which Scholarship Is Right for You?</h2><p>Share your academic background and study goals. Our team can help you explore opportunities that may align with your profile.</p></div>
+    <a class="usp-btn-primary" href="mailto:admissions@example.com?subject=Scholarship%20Consultation">Get Free Consultation</a>
+  </section>
+</div>
+
+<div class="compare-bar" id="compareBar">
+  <div class="usp-container compare-inner">
+    <div class="compare-summary"><strong id="compareCount">0 scholarships selected</strong><span>Select up to 3 opportunities to compare side by side.</span></div>
+    <div class="compare-actions"><button class="clear" id="clearCompare">Clear selection</button><button class="compare-open" id="openCompare">Compare Scholarships →</button></div>
+  </div>
+</div>
+
+<div class="usp-modal-backdrop" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="usp-modal">
+    <div class="modal-head"><h2 id="modalTitle">Compare Scholarships</h2><button class="close" id="closeModal" aria-label="Close">×</button></div>
+    <div class="compare-table-wrap"><div id="compareTable"/></div>
+  </div>
+</div>
+
+</div>
+        </t>
+    </template>
+
+    <record id="page_scholarships_find_scholarships" model="theme.website.page">
+        <field name="view_id" ref="scholarships_find_scholarships"/>
+        <field name="url">/scholarships/find-scholarships</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="programs_academic_english" name="Academic English Program | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-academic-english"><section class="hero"><div class="usp-container hero-grid"><div><p class="eyebrow">Language development</p><h1>Build Your English Skills for Academic Success</h1><p>Develop English language skills for communication and learning in an English-speaking academic environment through the Academic English program.</p><div class="actions"><a class="primary" href="#program">Explore Program Details</a><a class="outline" href="#consult">Request Program Consultation</a></div></div><div class="hero-card"><div class="label">ACADEMIC ENGLISH</div><div><h2>Build confidence. Communicate. Prepare to learn.</h2><div class="pill-row"><span class="pill">Foundation</span><span class="pill">Communication</span><span class="pill">English learning</span></div></div></div></div></section>
+
+<div class="usp-main usp-container">
+<section class="section" id="program"><div class="section-head"><p class="eyebrow">Program overview</p><h2>About the Academic English Program</h2><p>Academic English is designed to support students in developing English skills relevant to communication and learning. The program information identifies two learning areas: Foundation and Communication.</p></div>
+<div class="two-col"><article class="usp-card"><h3>Why Academic English?</h3><p>English can play an important role in students' preparation for an international learning environment. This program provides a structured opportunity to develop language skills before or alongside further academic preparation.</p></article><article class="usp-card"><h3>Who Is It For?</h3><p>Students who want to strengthen their English foundation and develop communication skills for learning and everyday academic interactions. Specific entry requirements and placement arrangements should be confirmed with the Academy.</p></article></div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Program structure</p><h2>Two Learning Areas</h2><p>The Academy's program information describes Academic English through Foundation and Communication. Detailed lesson hours, levels, and syllabus should be confirmed with the provider.</p></div>
+<div class="track-grid">
+ <article class="track"><span class="tag">LEARNING AREA 01</span><h3>Academic English Foundation</h3><p>Build a stronger base for understanding and using English in learning contexts.</p><ul><li>Develop foundational English language skills.</li><li>Build familiarity with English used in academic settings.</li><li>Strengthen confidence when engaging with English learning materials.</li></ul></article>
+ <article class="track"><span class="tag">LEARNING AREA 02</span><h3>Academic English Communication</h3><p>Develop the ability to communicate in English in learning and everyday academic situations.</p><ul><li>Build confidence in expressing ideas.</li><li>Practice communication in relevant learning contexts.</li><li>Develop readiness to participate in an English-speaking environment.</li></ul></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Learning focus</p><h2>Skills to Develop</h2><p>These are broad learning outcomes suggested by the two program areas. The exact skill components and assessment criteria should be confirmed against the Academy's official syllabus.</p></div>
+<div class="skills">
+ <article class="skill"><div class="icon">L</div><h3>Listening</h3><p>Build understanding of spoken English in learning and communication contexts.</p></article>
+ <article class="skill"><div class="icon">S</div><h3>Speaking</h3><p>Develop confidence expressing information, ideas, and responses in English.</p></article>
+ <article class="skill"><div class="icon">R</div><h3>Reading</h3><p>Strengthen understanding of written English and learning materials.</p></article>
+ <article class="skill"><div class="icon">W</div><h3>Writing</h3><p>Practice communicating information and ideas through written English.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Learning journey</p><h2>How to Get Started</h2><p>A simple inquiry process. Final placement, course selection, and study arrangements are subject to confirmation by the Academy.</p></div>
+<div class="process">
+ <article class="process-card"><b>STEP 01</b><h3>Request Information</h3><p>Share your learning goals and current English learning background.</p></article>
+ <article class="process-card"><b>STEP 02</b><h3>Discuss Your Learning Needs</h3><p>Ask the Academy or USA Program about available learning areas and suitable arrangements.</p></article>
+ <article class="process-card"><b>STEP 03</b><h3>Confirm Enrollment Details</h3><p>Review the syllabus, study format, schedule, fees, and applicable requirements before enrolling.</p></article>
+ <article class="process-card"><b>STEP 04</b><h3>Complete the Program</h3><p>Participate in the learning activities and complete the requirements communicated by the provider.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Completion recognition</p><h2>Certificate of Completion</h2><p>Students who complete the applicable program requirements may receive a certificate of completion from I.Can.Do.It.Academy, subject to the Academy's policies.</p></div>
+<div class="certificate"><div class="certificate-visual"><div><img class="seal-logo" src="/theme_usa_program_site/static/src/img/american-freedom-academy-logo.png" alt="American Freedom International Academy logo" width="720" height="392"/><strong>Certificate of Completion</strong><small>Academic English Program<br/>Illustrative layout only — not an official certificate</small></div></div><div class="certificate-copy"><h3>Recognizing Program Completion</h3><p>The Academic English certificate is intended to recognize completion of the Academy's program requirements. It is not an IELTS, TOEFL, or other standardized English proficiency test score.</p><p>Students should check the English language requirements of each university separately. Universities determine which English proficiency tests, score levels, or alternative evidence they accept.</p><div class="notice"><strong>Important:</strong> Do not present this certificate as an IELTS/TOEFL equivalent or as proof that a student meets a university's English admission requirement unless the university explicitly confirms acceptance.</div></div></div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Before enrollment</p><h2>Information to Confirm</h2><p>To help families make an informed decision, the detailed program page should publish the provider-confirmed information below.</p></div>
+<div class="two-col"><article class="usp-card"><h3>Course Details</h3><ul><li>Detailed syllabus and learning outcomes.</li><li>Available levels and placement method.</li><li>Course duration and total learning hours.</li><li>Online or other delivery format and schedule.</li></ul></article><article class="usp-card"><h3>Enrollment &amp; Assessment</h3><ul><li>Entry requirements and recommended starting level.</li><li>Assessment method and completion criteria.</li><li>Current tuition, payment terms, and refund policy.</li><li>Certificate issuance conditions and sample certificate.</li></ul></article></div></section>
+
+<section class="section faq"><div class="section-head"><p class="eyebrow">Need to know</p><h2>Frequently Asked Questions</h2></div>
+ <details><summary>What is the Academic English program?</summary><p>It is a language development program described by the Academy with Foundation and Communication learning areas, intended to support English development for communication and learning.</p></details>
+ <details><summary>Is Academic English the same as IELTS or TOEFL preparation?</summary><p>The information available identifies it as an Academic English program, not an IELTS or TOEFL test or certificate. Confirm separately whether any test preparation is included.</p></details>
+ <details><summary>Will I receive an English proficiency certificate?</summary><p>Students may receive a certificate of completion from I.Can.Do.It.Academy after meeting the program's requirements. This is not an IELTS or TOEFL score.</p></details>
+ <details><summary>How long does the program take?</summary><p>The program duration and learning hours have not been specified in the information currently available. Please request the latest schedule from the provider.</p></details>
+ <details><summary>Can this certificate be used for university admission?</summary><p>University English requirements vary. Students should confirm directly with each university whether it accepts this certificate or requires a standardized English test.</p></details>
+</section>
+
+<section class="cta" id="consult"><div><h2>Want to Learn More About Academic English?</h2><p>Talk with our team about the program structure, learning areas, enrollment details, and whether it may fit your academic preparation goals.</p></div><a class="primary" href="mailto:admissions@example.com?subject=Academic%20English%20Program%20Consultation">Request Program Consultation</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_programs_academic_english" model="theme.website.page">
+        <field name="view_id" ref="programs_academic_english"/>
+        <field name="url">/programs/academic-english</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

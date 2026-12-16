@@ -1,12 +1,18 @@
-// Color tokens for USA Program Theme
-:root {
-    --usa-navy: #102650;
-    --usa-blue: #17447d;
-    --usa-red: #df1830;
-    --usa-ink: #172747;
-    --usa-muted: #617087;
-    --usa-pale: #eef5fc;
-    --usa-line: #dfe7f0;
-    --usa-white: #ffffff;
-    --usa-shadow: 0 12px 34px rgba(17, 43, 81, 0.10);
+// Design tokens of the USA Program site. Prefixed: Odoo and Bootstrap define their own --blue, --white...
+:root{
+  /* color */
+  --usp-blue:#1769aa; --usp-navy:#102b50; --usp-navy2:#1b4473; --usp-navy-deep:#0b203a;
+  --usp-ink:#142f53; --usp-muted:#566a84; --usp-subtle:#627389;
+  --usp-line:#dde6ef; --usp-line-soft:#e8eef5; --usp-bg:#f5f8fc; --usp-pale:#eaf2fb; --usp-white:#fff;
+  --usp-gold:#f2ae3c; --usp-gold-ink:#8a5a0f; --usp-cyan:#28a6d6;
+  --usp-green:#1f7a52; --usp-greenbg:#e7f5ee; --usp-amber:#8a5a12; --usp-amberbg:#fff4df; --usp-red:#a03f3f; --usp-redbg:#fff0ef;
+  --usp-note-bg:#fff8e9; --usp-note-line:#f1dfb7; --usp-note-ink:#6f5220;
+  /* type */
+  --usp-font-body:"Open Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --usp-font-display:Montserrat,"Open Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --usp-fs-2xs:11px; --usp-fs-xs:12px; --usp-fs-sm:13px; --usp-fs-base:14px; --usp-fs-md:16px; --usp-fs-lg:18px;
+  /* shape, space, depth */
+  --usp-r-sm:8px; --usp-r-md:12px; --usp-r-lg:16px; --usp-r-pill:999px;
+  --usp-space-1:4px; --usp-space-2:8px; --usp-space-3:12px; --usp-space-4:16px; --usp-space-5:24px; --usp-space-6:32px; --usp-space-7:48px; --usp-space-8:72px;
+  --usp-shadow:0 12px 32px rgba(16,43,80,.08);
 }

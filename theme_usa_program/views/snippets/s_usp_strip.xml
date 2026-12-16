@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_usp_strip" name="USA Program Site - Highlights Strip">
+        <section class="s_usp_strip usp usp-index" data-snippet="s_usp_strip" data-name="USA Highlights Strip"><div class="strip"><div class="wrap"><span>⌖ Explore U.S. universities</span><span>✧ Discover scholarships</span><span>↗ Plan your application</span><span>▣ Prepare for your future</span></div></div></section>
+    </template>
+</odoo>

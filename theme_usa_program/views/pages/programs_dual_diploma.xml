@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="programs_dual_diploma" name="Dual Diploma Program | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-dual-diploma"><section class="hero"><div class="usp-container hero-grid"><div><p class="eyebrow">High school pathway</p><h1>Earn a U.S. High School Diploma Alongside Your Local Education</h1><p>An academic pathway for eligible high school students to combine their local high school education with online U.S. coursework.</p><div class="hero-actions"><a class="primary" href="#overview">Explore Program Details</a><a class="outline-light" href="#consult">Request Program Consultation</a></div></div><div class="hero-visual"><div class="visual-label">DUAL DIPLOMA · CREDIT OVERVIEW</div><div class="visual-title">Two learning pathways. One academic plan.</div><div class="credit-pair"><div class="credit-box"><strong>18</strong><span>Local school credits*</span></div><div class="plus">+</div><div class="credit-box"><strong>6</strong><span>Online U.S. credits</span></div></div></div></div></section>
+
+<div class="usp-main usp-container">
+<section class="section" id="overview"><div class="section-head"><p class="eyebrow">Program overview</p><h2>How the Dual Diploma Pathway Works</h2><p>Students continue their local high school education while completing the online U.S. coursework required by the Academy, subject to transcript evaluation and program requirements.</p></div>
+<div class="overview-grid"><div class="white-card"><h3>A Combined Academic Pathway</h3><p>According to the program information provided by I.Can.Do.It.Academy, the pathway is described as a 24-credit model combining evaluated local high school credits and online U.S. coursework.</p><div class="notice">Credit acceptance and graduation eligibility are subject to the Academy's review of each student's academic records and applicable program requirements.</div></div><div class="white-card"><h3>Credit Structure</h3><table class="credit-table"><tr><td>Local High School Education</td><td>18 credits*</td></tr><tr><td>Online U.S. Coursework</td><td>6 credits</td></tr><tr><td>Total described credit model</td><td>24 credits</td></tr></table><p style="font-size:11px;color:#8797aa;margin-top:8px">*Local credits are evaluated by the Academy; the 18-credit figure is a program description, not an automatic conversion of every student's transcript.</p></div></div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Student eligibility</p><h2>Who Can Apply?</h2><p>The program is intended for students who are still enrolled in high school in their home country. Individual eligibility must be confirmed through an academic review.</p></div><div class="two-col"><article class="list-card"><h3>Student Profile</h3><ul><li>Currently enrolled in a local high school.</li><li>Has not yet graduated from high school in their home country.</li><li>Can provide academic records for evaluation.</li><li>Is prepared to complete the required online U.S. coursework.</li></ul></article><article class="list-card"><h3>When Can Students Start?</h3><ul><li>Students in Grades 9–12 may inquire about the pathway.</li><li>Starting grade does not by itself confirm eligibility for diploma completion.</li><li>Credit evaluation and graduation timing depend on the student's transcript and remaining requirements.</li><li>Students who have already graduated should request an individual eligibility review.</li></ul></article></div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Online U.S. coursework</p><h2>Curriculum &amp; Credit Requirements</h2><p>The Academy has described the six online credits as the following course groups.</p></div><div class="subjects">
+ <article class="subject"><span class="credits">2 CREDITS</span><h3>Academic English &amp; Cultural Immersion</h3><p>Academic English and cultural learning coursework.</p></article>
+ <article class="subject"><span class="credits">1 CREDIT</span><h3>U.S. History</h3><p>Coursework focused on U.S. history.</p></article>
+ <article class="subject"><span class="credits">1 CREDIT</span><h3>U.S. Government &amp; Economics</h3><p>Coursework covering government and economics.</p></article>
+ <article class="subject"><span class="credits">2 CREDITS</span><h3>Elective Courses</h3><p>Electives selected according to program requirements.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Digital course catalog</p><h2>Explore 100+ Academic Courses</h2><p>The supplied program materials describe a digital curriculum with more than 100 academic courses across core subjects, electives, career-focused learning, and advanced coursework. The examples below are taken from the course list provided.</p></div>
+<div class="two-col">
+ <article class="list-card"><h3>Core Academic Subjects</h3><ul>
+  <li><strong>English Language Arts:</strong> English I–IV, English Honors, Speech, Writing, Applied Communications.</li>
+  <li><strong>Mathematics:</strong> Algebra, Geometry, Pre-Calculus, Statistics, Probability, and Financial Mathematics.</li>
+  <li><strong>Science:</strong> Biology, Chemistry, Physics, Environmental Science, Anatomy &amp; Physiology, Zoology.</li>
+  <li><strong>Social Studies:</strong> U.S. History, World History, Civics, U.S. Government, Economics, Psychology.</li>
+ </ul></article>
+ <article class="list-card"><h3>Additional Learning Areas</h3><ul>
+  <li><strong>World Languages:</strong> Spanish, French, German, and Latin.</li>
+  <li><strong>Arts:</strong> Art History, Music, and Visual Art.</li>
+  <li><strong>Business:</strong> Accounting, Business Communication, Entrepreneurship, and Personal Financial Literacy.</li>
+  <li><strong>Career &amp; Medical:</strong> Medical Terminology, Nursing Fundamentals, Nutrition, and Forensic Science.</li>
+  <li><strong>Technology:</strong> Computer Fundamentals, Networking, Cybersecurity, and Web Programming.</li>
+  <li><strong>Other electives:</strong> Family &amp; Consumer Science, Health, Physical Education, and more.</li>
+ </ul></article>
+</div>
+<div class="notice">This is a selection of subjects shown in the supplied course catalog image, not a complete or guaranteed list of courses available to every student. Course availability, prerequisites, and credit eligibility should be confirmed with the Academy.</div>
+</section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Learning features</p><h2>Flexible Digital Learning Experience</h2><p>The program presentation describes the digital curriculum with the following learning features.</p></div>
+<div class="benefits">
+ <article class="benefit"><h3>Innovative &amp; Interactive</h3><p>Digital coursework designed to engage students through an online learning experience.</p></article>
+ <article class="benefit"><h3>Self-Paced Learning</h3><p>Students can progress at their own pace, schedule, and preferred device, as described in the materials.</p></article>
+ <article class="benefit"><h3>Easy to Navigate</h3><p>The curriculum is presented as convenient and designed to be straightforward to use.</p></article>
+ <article class="benefit"><h3>Weekly Reports</h3><p>Weekly progress reports are listed as a feature in the supplied program presentation.</p></article>
+</div>
+<div class="white-card" style="margin-top:14px"><h3>Advanced &amp; Specialized Courses</h3><p style="margin-bottom:10px">The supplied materials list advanced options in STEM, IT, Honors, and Advanced Placement (AP), as well as world languages including French, Spanish, German, Chinese, and Latin.</p><p>Examples of AP subjects shown include English Language and Composition, English Literature and Composition, Calculus AB/BC, Statistics, Biology, Chemistry, Environmental Science, Physics 1, U.S. History, Microeconomics, Macroeconomics, U.S. Government and Politics, and Psychology.</p></div>
+<div class="notice"><strong>Honors Diploma:</strong> The presentation states that students may earn a High School Diploma with Honors with a GPA of 3.8 or above. Confirm the applicable GPA calculation, course requirements, grading policy, and award conditions directly with the Academy before publishing this as a guaranteed outcome.</div>
+</section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Your learning journey</p><h2>How Does It Work?</h2><p>A typical sequence from initial academic review through graduation review.</p></div><div class="steps">
+ <article class="step"><b>STEP 01</b><h3>Student Assessment</h3><p>Submit academic records and student information for initial review.</p></article>
+ <article class="step"><b>STEP 02</b><h3>Credit Evaluation</h3><p>The Academy reviews the transcript and determines applicable credits.</p></article>
+ <article class="step"><b>STEP 03</b><h3>Course Enrollment</h3><p>Confirm the required online courses and enrollment arrangements.</p></article>
+ <article class="step"><b>STEP 04</b><h3>Complete Coursework</h3><p>Complete course activities and assessments according to Academy requirements.</p></article>
+ <article class="step"><b>STEP 05</b><h3>Graduation Review</h3><p>The Academy reviews credits and applicable graduation requirements.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">About the program organization</p><h2>USA Program &amp; I.Can.Do.It.Academy</h2><p>The materials provided describe USA Program's international student support background and the creation of I.Can.Do.It.Academy as its virtual private school initiative.</p></div>
+<div class="two-col">
+ <article class="list-card"><h3>USA Program</h3><p style="font-size:13px;color:var(--usp-muted);margin:0 0 10px">The supplied presentation states that USA Program was established in 1995 and has sponsored international students seeking to live and study in the United States.</p><p style="font-size:12px;color:#8493a6;margin:0">This historical statement is reproduced from the materials supplied and should be confirmed by the organization before public launch.</p></article>
+ <article class="list-card"><h3>Four Digital Course Areas</h3><ul><li>High School Courses: Dual Diploma Program with University Placement.</li><li>Language Course: Academic English with American Culture &amp; Customs.</li><li>Pathway Program: Academic Readiness, Career Exploration, and University Preparation.</li><li>CTE Courses: Career &amp; Technical Education courses for U.S. industry certification.</li></ul></article>
+</div>
+</section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Academic provider</p><h2>About I.Can.Do.It.Academy</h2><p>Learn about the institution identified by the program provider as delivering the online U.S. coursework.</p></div>
+<div class="provider">
+ <div class="provider-brand"><div><img class="provider-logo" src="/theme_usa_program_site/static/src/img/american-freedom-academy-logo.png" alt="American Freedom International Academy logo" width="720" height="392"/><h3>I.Can.Do.It.Academy</h3><p>Virtual private school · Established 2021</p></div><div class="visual-label" style="color:var(--usp-blue)">ACADEMIC PROGRAM PROVIDER</div></div>
+ <div class="provider-content"><h2>A Florida-Registered Private Educational Institution</h2><p>The supplied materials state that I.Can.Do.It.Academy was created in 2021 as a virtual private school to extend educational opportunities to students worldwide. The Academy reports that it is registered in Orange County, Florida, and listed in the Florida Department of Education's School Choice Program directory.</p>
+  <div class="details">
+   <div class="detail-item"><span>INSTITUTION NAME</span><strong>I.Can.Do.It.Academy</strong></div>
+   <div class="detail-item"><span>ESTABLISHED</span><strong>2021</strong></div>
+   <div class="detail-item"><span>INSTITUTION TYPE</span><strong>Private educational institution</strong></div>
+   <div class="detail-item"><span>LOCATION</span><strong>Orange County, Florida, USA</strong></div>
+   <div class="detail-item"><span>REGISTRATION DIRECTORY</span><strong>Florida DOE School Choice Program</strong></div>
+   <div class="detail-item"><span>REGISTRATION NUMBER</span><strong>#6097</strong></div>
+  </div>
+  <div class="mission"><strong>Our mission</strong><br/>To provide international students with a focused introduction to the American education system and prepare them for success at U.S. colleges and universities.</div>
+  <a class="verify" href="https://web09.fldoe.org/PrivateSchoolDirectory/" target="_blank" rel="noopener">Verify School Registration</a>
+ </div>
+</div>
+<div class="notice"><strong>Credential and course verification:</strong> The supplied presentation includes a sample High School Diploma certificate and states that an Honors Diploma may be available at a GPA of 3.8 or above. Confirm the exact diploma issuer, completion criteria, GPA rules, transcript format, and course-credit treatment with the Academy. Directory registration is not the same as accreditation by an independent external accrediting organization. The Academy has stated that it does not hold external accreditation. Families should confirm the diploma issuer, graduation requirements, and acceptance of the credential with each university they may apply to.</div>
+</section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Learning experience</p><h2>What Students Can Expect</h2><p>Program features described by the provider. Specific schedules, platforms, and instructional arrangements should be confirmed before enrollment.</p></div><div class="benefits">
+ <article class="benefit"><h3>Online U.S. Coursework</h3><p>Complete the required U.S. courses online alongside local high school studies.</p></article>
+ <article class="benefit"><h3>English-Based Learning</h3><p>Engage with academic content in English through the designated courses.</p></article>
+ <article class="benefit"><h3>Academic Exposure</h3><p>Gain an introduction to selected subjects in the U.S. high school curriculum.</p></article>
+ <article class="benefit"><h3>Higher Education Preparation</h3><p>Build familiarity with aspects of the U.S. academic environment.</p></article>
+</div></section>
+
+<section class="section"><div class="investment"><div><p class="eyebrow">Program investment</p><h2>Preparation Program</h2><p>The package information provided by the Academy lists Dual Diploma coursework and Academic English.</p></div><div class="price">$10,000<small>Program price stated in supplied materials</small></div></div><p style="font-size:11px;color:#8493a6;margin:9px 2px">Confirm the current price, payment schedule, inclusions, additional costs, and refund policy with USA Program before enrollment.</p></section>
+
+<section class="section faq"><div class="section-head"><p class="eyebrow">Need to know</p><h2>Frequently Asked Questions</h2></div>
+ <details><summary>Can students study the Dual Diploma while attending a local high school?</summary><p>The pathway is described for students who continue their local high school education while completing online U.S. coursework, subject to eligibility and transcript review.</p></details>
+ <details><summary>How are local high school credits evaluated?</summary><p>The Academy reviews the student's academic transcript to determine which credits may be applicable. Families should request an individual evaluation before relying on a credit estimate.</p></details>
+ <details><summary>Can students start in Grade 9 or Grade 10?</summary><p>Students in Grades 9–12 may inquire about the program. Starting in a particular grade does not guarantee that all diploma requirements can be completed; the Academy must review the student's circumstances.</p></details>
+ <details><summary>Is the program externally accredited?</summary><p>The Academy has stated that it is not accredited by an independent external accrediting organization. Its directory registration should not be represented as external accreditation.</p></details>
+ <details><summary>Does completing the program guarantee admission to a U.S. university?</summary><p>No. Each university sets its own admission and credential evaluation policies. Students should confirm acceptance of the credential with their intended universities.</p></details>
+ <details><summary>How long does the program take to complete?</summary><p>Completion time depends on the student's transcript evaluation, course progress, and graduation requirements. Confirm an individual study plan with the Academy.</p></details>
+</section>
+
+<section class="cta" id="consult"><div><h2>Is the Dual Diploma Program Right for Your Student?</h2><p>Request a consultation to discuss eligibility, transcript evaluation, program requirements, and next steps.</p></div><a class="primary" href="mailto:admissions@example.com?subject=Dual%20Diploma%20Program%20Consultation">Request Program Consultation</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_programs_dual_diploma" model="theme.website.page">
+        <field name="view_id" ref="programs_dual_diploma"/>
+        <field name="url">/programs/dual-diploma</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

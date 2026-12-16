@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="choose" name="Choose Your U.S. University | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-choose"><section class="hero"><div class="usp-container hero-grid">
+<div><p class="eyebrow">YOUR JOURNEY · STEP 01</p><h1>Choose the Right University for Your Future.</h1><p class="usp-lead">Explore U.S. universities, compare academic programs and estimated costs, and discover scholarship opportunities to build a shortlist that fits your goals.</p><div class="hero-actions"><a class="usp-btn" href="#university-search">Explore Universities →</a><a class="ghost" href="#consult">Get Free Consultation</a></div></div>
+<aside class="hero-panel"><span class="tag">STEP 01 · CHOOSE</span><h2>Start with what matters to you.</h2><p>Consider your preferred major, study level, location, budget, campus environment, and available scholarship opportunities.</p><div class="mini-grid"><div class="mini"><b>01</b>Discover universities</div><div class="mini"><b>02</b>Explore programs</div><div class="mini"><b>03</b>Review costs &amp; scholarships</div><div class="mini"><b>04</b>Build your shortlist</div></div></aside>
+</div></section>
+<div class="usp-main usp-container">
+<section class="section"><div class="section-head"><p class="eyebrow">THE BIG PICTURE</p><h2>Your Journey to the USA</h2><p>Choose is the first stage: explore your options and identify universities that match your academic interests and personal priorities.</p></div>
+<div class="stagebar"><a class="stage current" href="/choose"><small>STEP 01</small><strong>Choose</strong><span>University discovery · Programs · Scholarships</span></a><a class="stage" href="/apply"><small>STEP 02</small><strong>Apply</strong><span>Admission requirements · Documents · Submission</span></a><a class="stage" href="/prepare"><small>STEP 03</small><strong>Prepare</strong><span>Student visa · Interview · Travel &amp; arrival</span></a></div></section>
+
+<section class="section" id="university-search"><div class="section-head"><p class="eyebrow">FIND YOUR FIT</p><h2>Explore Universities in the United States</h2><p>Search and filter university profiles by name, location, study level, and institution type. Open a profile to review its programs, estimated costs, scholarships, and admission information.</p></div>
+<div class="filters"><input id="search" type="search" placeholder="Search university or state..." aria-label="Search university or state"/><select id="level"><option value="">All study levels</option><option>Undergraduate</option><option>Graduate</option></select><select id="region"><option value="">All regions</option><option>West</option><option>South</option><option>Midwest</option><option>Northeast</option><option>Southwest</option></select><select id="type"><option value="">Institution type</option><option>Public</option><option>Private</option></select><button onclick="filterUniversities()">Search</button></div>
+<div class="results-top"><p id="count">Showing 20 partner universities</p><select aria-label="Sort universities"><option>Sort: Recommended</option><option>Name: A–Z</option><option>Location</option></select></div>
+<div class="cards" id="cards"/><p class="note">20 partner universities compiled from USA Program partner materials. Confirm each institution's current programs, tuition, scholarships, and admission requirements against official sources before publishing.</p></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">LOOK BEYOND THE NAME</p><h2>What Should You Compare?</h2><p>A good university match is about more than rankings. Review the factors that can affect your academic experience, total cost, and future plans.</p></div>
+<div class="two"><article class="panel"><h3>Academic Fit</h3><ul class="list"><li><span class="bullet">1</span>Available majors, concentrations, and degree levels</li><li><span class="bullet">2</span>Admission requirements and English proficiency</li><li><span class="bullet">3</span>Learning environment, class format, and academic support</li><li><span class="bullet">4</span>Internship, research, and career development opportunities</li></ul></article><article class="panel"><h3>Financial &amp; Personal Fit</h3><ul class="list"><li><span class="bullet">1</span>Estimated tuition, fees, housing, and living expenses</li><li><span class="bullet">2</span>Scholarship availability, eligibility, and renewal conditions</li><li><span class="bullet">3</span>Location, climate, transportation, and campus setting</li><li><span class="bullet">4</span>Application deadlines and intended start term</li></ul></article></div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">MAKE AN INFORMED CHOICE</p><h2>Compare Your University Shortlist</h2><p>Select the Compare boxes above to build a shortlist. The table below shows the kind of information students should compare before deciding.</p></div>
+<div class="comparebox"><table><thead><tr><th>What to compare</th><th>University A</th><th>University B</th><th>University C</th></tr></thead><tbody><tr><td>Location</td><td>City &amp; State</td><td>City &amp; State</td><td>City &amp; State</td></tr><tr><td>Study level</td><td>Undergraduate / Graduate</td><td>Undergraduate / Graduate</td><td>Undergraduate / Graduate</td></tr><tr><td>Preferred major</td><td>Program availability</td><td>Program availability</td><td>Program availability</td></tr><tr><td>Estimated annual cost</td><td>Verify with university</td><td>Verify with university</td><td>Verify with university</td></tr><tr><td>Scholarship options</td><td>Eligibility &amp; award</td><td>Eligibility &amp; award</td><td>Eligibility &amp; award</td></tr><tr><td>Application deadline</td><td>Confirm intake</td><td>Confirm intake</td><td>Confirm intake</td></tr></tbody></table></div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">EXPLORE YOUR OPTIONS</p><h2>Build Your Academic Plan</h2><p>Once you have a shortlist, explore the next level of detail for each university.</p></div>
+<div class="cards">
+<article class="panel"><h3>Academic Programs</h3><p>Explore majors, degree levels, program structure, and academic requirements.</p><a class="textlink" href="#university-search">Explore Programs →</a></article>
+<article class="panel"><h3>Tuition &amp; Living Costs</h3><p>Review estimated tuition, fees, housing, meals, insurance, and other expenses.</p><a class="textlink" href="#university-search">Review University Costs →</a></article>
+<article class="panel"><h3>Scholarship Opportunities</h3><p>Discover university scholarships and review eligibility, award details, and deadlines.</p><a class="textlink" href="/scholarships/find-scholarships">Find Scholarships →</a></article>
+</div></section>
+
+<section class="cta" id="consult"><div><p class="eyebrow">NEED HELP CHOOSING?</p><h2>Let's Find the Right University for You.</h2><p>Share your preferred major, study level, academic background, budget, and target start date. USA Program can help you organize your options and understand the next steps.</p></div><a class="usp-btn" href="mailto:admissions@example.com?subject=University%20Selection%20Consultation">Get University Guidance →</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_choose" model="theme.website.page">
+        <field name="view_id" ref="choose"/>
+        <field name="url">/choose</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

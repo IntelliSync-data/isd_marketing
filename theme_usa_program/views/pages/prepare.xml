@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="prepare" name="Prepare for Your U.S. Studies | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-prepare"><section class="hero"><div class="usp-container hero-grid">
+<div><p class="eyebrow">YOUR JOURNEY · STEP 03</p><h1>Prepare for Your New Journey in the USA.</h1><p class="usp-lead">Get ready for the next chapter. Understand the student visa process, prepare for your interview, and plan your travel and arrival before starting your studies in the United States.</p><div class="hero-actions"><a class="usp-btn" href="#prepare-steps">Explore Preparation Steps →</a><a class="ghost" href="#consult">Get Preparation Guidance</a></div></div>
+<aside class="hero-panel"><span class="mini">STAGE 03 · PREPARE</span><h2>From admission to your first day on campus.</h2><p>Plan the key tasks that may follow your admission offer, from school-issued documents and visa preparation to travel and arrival arrangements.</p><div class="chips"><span class="chip">I-20 &amp; School Documents</span><span class="chip">F-1 Visa</span><span class="chip">Interview</span><span class="chip">Arrival</span></div></aside>
+</div></section>
+
+<div class="usp-main usp-container">
+<section class="section"><div class="section-head"><p class="eyebrow">THE BIG PICTURE</p><h2>Your Journey to the USA</h2><p>Prepare is the third stage of your journey. Once you have an admission decision and choose your university, you can move on to visa preparation and planning your arrival.</p></div>
+<div class="stagebar">
+<a class="stage" href="/choose"><small>STEP 01</small><strong>Choose</strong><span>University discovery · Programs · Scholarships</span></a>
+<a class="stage" href="/apply"><small>STEP 02</small><strong>Apply</strong><span>Admission requirements · Documents · Submission</span></a>
+<a class="stage current" href="/prepare"><small>STEP 03</small><strong>Prepare</strong><span>Student visa · Interview · Travel &amp; arrival</span></a>
+</div></section>
+
+<section class="section" id="prepare-steps"><div class="section-head"><p class="eyebrow">GET READY TO STUDY</p><h2>Your Preparation Roadmap</h2><p>Use these stages to organize your next steps. The exact process and timing depend on your university, individual circumstances, and current U.S. government instructions.</p></div>
+<div class="steps">
+<article class="step"><div class="num">01</div><h3>Complete University Enrollment Steps</h3><p>Accept your offer and follow the university's instructions for new international students.</p><ul><li>Review offer conditions and enrollment deadlines</li><li>Submit deposits or forms, if required</li><li>Provide financial and identity documents requested by the school</li><li>Ask the university about its international student process</li></ul></article>
+<article class="step"><div class="num">02</div><h3>Prepare for the F-1 Student Visa</h3><p>Understand the documents and application steps for a student visa.</p><ul><li>Receive the Form I-20 from your SEVP-certified school</li><li>Review your information on the I-20 carefully</li><li>Follow official instructions for the SEVIS I-901 fee</li><li>Complete the DS-160 and visa application steps</li></ul></article>
+<article class="step"><div class="num">03</div><h3>Prepare for Your Visa Interview</h3><p>Be ready to explain your study plans clearly and truthfully.</p><ul><li>Understand your chosen university and program</li><li>Know how your studies will be funded</li><li>Organize the documents requested for your appointment</li><li>Practice concise, honest answers about your plans</li></ul></article>
+<article class="step"><div class="num">04</div><h3>Plan Travel &amp; Arrival</h3><p>Once your visa is issued, prepare for your trip and the transition to campus life.</p><ul><li>Review the university's arrival and check-in instructions</li><li>Arrange housing and airport transportation</li><li>Prepare essential documents for travel</li><li>Review orientation, health insurance, and campus services</li></ul></article>
+<article class="step"><div class="num">05</div><h3>Get Ready for Campus Life</h3><p>Learn what to expect as you begin studying and living in a new environment.</p><ul><li>Attend international student orientation</li><li>Understand academic expectations and campus rules</li><li>Set up communication, banking, and local transport</li><li>Connect with student support services</li></ul></article>
+<article class="step"><div class="num">06</div><h3>Start Your U.S. Studies</h3><p>Complete the university's arrival requirements and begin your academic journey.</p><ul><li>Check in with the university as instructed</li><li>Confirm your class schedule and academic advisor</li><li>Know how to contact the international student office</li><li>Keep your immigration documents and records organized</li></ul></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">STUDENT VISA PREPARATION</p><h2>F-1 Visa: Key Items to Understand</h2><p>The F-1 visa is for eligible students pursuing academic studies at an appropriately authorized U.S. school. Follow the latest instructions from your school and the U.S. government.</p></div>
+<div class="two">
+<article class="panel"><h3>School-Issued Documents</h3><ul class="checklist"><li><span class="check">✓</span>Admission and enrollment instructions from your university</li><li><span class="check">✓</span>Form I-20 issued by your eligible school after its required steps</li><li><span class="check">✓</span>Personal details on the I-20 checked for accuracy</li><li><span class="check">✓</span>Financial evidence and supporting documents requested by the school</li></ul></article>
+<article class="panel"><h3>Visa Application Preparation</h3><ul class="checklist"><li><span class="check">✓</span>SEVIS I-901 fee instructions and payment record, where applicable</li><li><span class="check">✓</span>DS-160 confirmation and appointment instructions</li><li><span class="check">✓</span>Passport and supporting documents required for the interview</li><li><span class="check">✓</span>Current guidance from the U.S. Embassy or Consulate</li></ul></article>
+</div>
+<div class="notice"><strong>Important:</strong> USA Program does not issue Form I-20 or grant U.S. visas. Form I-20 is issued by the eligible school; visa decisions are made by U.S. consular officers. Completing preparation steps does not guarantee visa approval.</div>
+<div class="info">Visa application procedures, fees, appointment availability, and document requirements may change. Always confirm the current requirements through your university's international student office and official U.S. government channels.</div>
+</section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">BEFORE YOU DEPART</p><h2>Travel &amp; Arrival Checklist</h2><p>Prepare practical arrangements in advance and follow the arrival guidance provided by your university.</p></div>
+<div class="two">
+<article class="panel"><h3>Documents to Keep Accessible</h3><ul class="checklist"><li><span class="check">✓</span>Passport with the required visa, if issued</li><li><span class="check">✓</span>Form I-20 and school admission information</li><li><span class="check">✓</span>Travel and accommodation details</li><li><span class="check">✓</span>Copies of important financial and personal records</li><li><span class="check">✓</span>University contact and emergency information</li></ul></article>
+<article class="panel"><h3>Practical Arrangements</h3><ul class="checklist"><li><span class="check">✓</span>Confirm housing move-in dates and address</li><li><span class="check">✓</span>Check university arrival and orientation dates</li><li><span class="check">✓</span>Plan airport pickup or ground transportation</li><li><span class="check">✓</span>Review health insurance and medical requirements</li><li><span class="check">✓</span>Plan a realistic first-week budget</li></ul></article>
+</div>
+<div class="notice"><strong>Travel reminder:</strong> Avoid making non-refundable travel arrangements until you have reviewed your visa status and your university's arrival instructions.</div>
+</section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">YOUR FIRST WEEKS</p><h2>Settle In &amp; Start Campus Life</h2><p>Your transition continues after you arrive. Use your university's official guidance to complete required check-in and orientation activities.</p></div>
+<div class="timeline">
+<div class="time"><b>BEFORE DEPARTURE</b><h3>Confirm Your Plans</h3><p>Check travel dates, housing, arrival instructions, and the documents you need to carry.</p></div>
+<div class="time"><b>ON ARRIVAL</b><h3>Enter &amp; Get Settled</h3><p>Follow the instructions of U.S. officials and your university. Keep your documents accessible.</p></div>
+<div class="time"><b>UNIVERSITY CHECK-IN</b><h3>Attend Orientation</h3><p>Complete the school's international student check-in and attend required orientation.</p></div>
+<div class="time"><b>FIRST SEMESTER</b><h3>Begin Your Studies</h3><p>Connect with academic support, student services, and your campus community.</p></div>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">HOW USA PROGRAM CAN HELP</p><h2>Guidance as You Prepare</h2><p>USA Program can help students understand the preparation journey and organize questions for their university. Official school and government instructions always take priority.</p></div>
+<div class="two">
+<article class="panel"><h3>Preparation Support</h3><ul class="checklist"><li><span class="check">✓</span>Explain the general sequence of post-admission preparation</li><li><span class="check">✓</span>Help you organize questions for your university's international office</li><li><span class="check">✓</span>Provide general interview preparation and study-plan guidance</li><li><span class="check">✓</span>Help you plan travel, arrival, and transition tasks</li></ul></article>
+<article class="panel"><h3>Official Responsibilities</h3><ul class="checklist"><li><span class="check">✓</span>The university determines enrollment and issues Form I-20 when eligible</li><li><span class="check">✓</span>U.S. government agencies administer immigration and visa processes</li><li><span class="check">✓</span>Consular officers make visa decisions</li><li><span class="check">✓</span>Students must follow current official requirements and deadlines</li></ul></article>
+</div></section>
+
+<section class="cta" id="consult"><div><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h2>Get Ready for Your Journey to the USA.</h2><p>Tell us about your admission status, target university, and questions about preparing for your studies. Our team can help you organize the next steps.</p></div><a class="usp-btn" href="mailto:admissions@example.com?subject=U.S.%20Study%20Preparation%20Guidance">Request Preparation Guidance →</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_prepare" model="theme.website.page">
+        <field name="view_id" ref="prepare"/>
+        <field name="url">/prepare</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="programs_university_pathway" name="University Pathway Program | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-university-pathway"><section class="hero"><div class="usp-container hero-grid"><div><p class="eyebrow">University &amp; career preparation</p><h1>Your Bridge to U.S. University &amp; Global Opportunities</h1><p class="subtitle">University Pathway Program</p><p class="desc">A six-month online program designed to connect your current education with university admission preparation, career readiness, and global opportunities.</p><div class="actions"><a class="primary" href="#tracks">Explore Learning Tracks</a><a class="outline" href="#consult">Request Program Consultation</a></div></div><div class="hero-card"><div class="label">PROGRAM AT A GLANCE</div><h2>Prepare for your next academic and career steps.</h2><div class="stats"><div class="stat"><strong>6 months</strong><span>24 weeks · fully online</span></div><div class="stat"><strong>3</strong><span>Integrated learning tracks</span></div></div></div></div></section>
+
+<div class="usp-main usp-container">
+<section class="section"><div class="section-head"><p class="eyebrow">Program basics</p><h2>One Program. Three Areas of Preparation.</h2><p>The University Pathway Program brings together academic readiness, career exploration, and university preparation. The supplied program materials describe a 24-week online learning experience.</p></div>
+<div class="grid2"><article class="usp-card"><h3>Program Purpose</h3><p>Bridge your current education to university admission preparation, career readiness, and global opportunities. Students develop practical materials and a clearer plan for their next steps.</p></article><article class="usp-card"><h3>Program Format</h3><p>Duration: 6 months / 24 weeks. Delivery: fully online, with flexible learning features described in the program materials. Confirm the current weekly schedule and lesson structure before enrollment.</p></article></div></section>
+
+<section class="section" id="tracks"><div class="section-head"><p class="eyebrow">Three integrated learning tracks</p><h2>Explore What You Will Learn</h2><p>The three tracks are designed to work together, helping students strengthen academic skills, explore future careers, and prepare for university applications.</p></div>
+<div class="tracks">
+ <article class="track"><span class="tag">TRACK A</span><h3>Academic Readiness</h3><p>Develop skills for university-level learning and communication.</p><ul><li>Academic English — vocabulary, comprehension, and communication for university-level work.</li><li>Critical reading — analyze, summarize, and evaluate academic texts.</li><li>U.S.-style writing — structure arguments, cite sources, and write clear, persuasive essays.</li><li>Research &amp; presentation skills — find reliable information and speak confidently.</li></ul></article>
+ <article class="track"><span class="tag">TRACK B</span><h3>Career Exploration</h3><p>Explore fields, understand career options, and connect strengths to possible study paths.</p><ul><li>Explore high-growth fields: STEM, Business, Technology, Health Science, Engineering, and Media.</li><li>Understand career roles, industry expectations, and trends in the U.S.</li><li>Identify personal strengths and match them to suitable majors and professions.</li><li>Complete a mini-project applying skills in a chosen field.</li></ul></article>
+ <article class="track"><span class="tag">TRACK C</span><h3>University Preparation</h3><p>Understand the U.S. admission process and prepare application materials.</p><ul><li>Learn admission timelines, requirements, and institution types.</li><li>Choose a major and school based on program, location, budget, and scholarship potential.</li><li>Draft and refine a personal statement.</li><li>Build a digital portfolio of achievements, projects, and activities.</li><li>Practice interviews, professional communication, and strategies.</li></ul></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Program experience</p><h2>Key Features</h2><p>Features listed in the supplied University Pathway materials.</p></div><div class="features">
+ <article class="feature"><div class="icon">↗</div><h3>Flexible Online Learning</h3><p>Study from home and progress at your own pace, as described in the program materials.</p></article>
+ <article class="feature"><div class="icon">AI</div><h3>AI-Enhanced Tools</h3><p>Practice speaking and writing with tools that provide real-time feedback.</p></article>
+ <article class="feature"><div class="icon">US</div><h3>Real U.S. Insight</h3><p>Videos introduce student life and culture in Central Florida.</p></article>
+ <article class="feature"><div class="icon">✓</div><h3>Personalized Advising</h3><p>Receive guidance through different stages of your preparation journey.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Your outcomes</p><h2>What You Gain</h2><p>By the end of the program, the materials indicate that students work toward a set of practical application and career-readiness deliverables.</p></div><div class="outputs">
+ <article class="output"><b>01 · CAREER PROFILE</b><h3>Professional Resume</h3><p>For university, scholarship, and internship applications.</p></article>
+ <article class="output"><b>02 · APPLICATION WRITING</b><h3>Personal Statement Draft</h3><p>A draft to customize for individual university applications.</p></article>
+ <article class="output"><b>03 · SHOWCASE</b><h3>Digital Portfolio</h3><p>Present achievements, projects, activities, and best work.</p></article>
+ <article class="output"><b>04 · ACTION PLAN</b><h3>University Application Plan</h3><p>Target schools, deadlines, and next steps across U.S. and international options.</p></article>
+ <article class="output"><b>05 · SCHOLARSHIP</b><h3>Scholarship Readiness Profile</h3><p>Organize strengths and position the student for scholarship opportunities.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Where you can go</p><h2>Partner Network</h2><p>The supplied materials describe a network of U.S. universities and international partner institutions. Students should review each institution's own admission, program, and scholarship requirements.</p></div>
+<div class="network"><div class="network-top"><div><h3>Explore U.S. and International Options</h3><p>Partner network figures and institution examples below are reproduced from the program materials provided.</p></div><div class="network-badge"><strong>122+</strong><span>U.S. PARTNER UNIVERSITIES</span><span>ACROSS 36 STATES</span></div></div>
+<div class="country-grid">
+ <div class="country"><strong>United States</strong><p>Undergraduate, Master's, PhD, and Certificate programs.</p></div>
+ <div class="country"><strong>United Kingdom</strong><p>Heriot-Watt, Cardiff, Durham, Kingston, Leeds, Royal Holloway, Sheffield, Surrey, Sussex, and more.</p></div>
+ <div class="country"><strong>Ireland</strong><p>University College Dublin and Heriot-Watt Ireland.</p></div>
+ <div class="country"><strong>United Arab Emirates</strong><p>Heriot-Watt University Dubai.</p></div>
+ <div class="country"><strong>Malaysia</strong><p>Heriot-Watt University Malaysia.</p></div>
+ <div class="country"><strong>Canada</strong><p>Corpus Christi &amp; St Mark's College.</p></div>
+</div>
+<div class="callout"><strong>Conditional offer information:</strong> The supplied materials state that eligible Signature Universities may provide a Conditional Offer Letter within five days. This is not a guarantee of admission or a timeline applicable to every university or applicant. Confirm eligibility, participating institutions, and current processing terms before relying on this statement.</div>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">After completion</p><h2>Next Steps After the Program</h2><p>Completing the Pathway Program can help students organize their next steps. Any admission, scholarship, visa, or campus support remains subject to the relevant institution and authority requirements.</p></div>
+<div class="next-grid">
+ <article class="next"><div class="num">1</div><div><h3>Apply to U.S. Partner Universities</h3><p>Access admissions and scholarship application guidance for relevant partner universities.</p></div></article>
+ <article class="next"><div class="num">2</div><div><h3>Explore Honors Dual Diploma</h3><p>Students may explore continuing toward an Honors Dual Diploma. The materials associate higher GPA with larger scholarship offers; actual awards depend on university criteria and decisions.</p></div></article>
+ <article class="next"><div class="num">3</div><div><h3>Consider International Institutions</h3><p>Explore partner institutions in the UK, Ireland, UAE, Malaysia, and Canada as additional options.</p></div></article>
+ <article class="next"><div class="num">4</div><div><h3>Add CTE Certifications</h3><p>Explore Career &amp; Technical Education options for additional career-ready skills and credentials.</p></div></article>
+ <article class="next"><div class="num">5</div><div><h3>Prepare for the F-1 Visa Process</h3><p>Receive visa guidance and pre-arrival preparation. Visa decisions are made by the U.S. government; eligible schools handle the applicable student documentation.</p></div></article>
+ <article class="next"><div class="num">6</div><div><h3>Plan for Arrival &amp; Campus Life</h3><p>Review practical preparation and on-campus support options where available through the relevant institution.</p></div></article>
+</div></section>
+
+<section class="section faq"><div class="section-head"><p class="eyebrow">Need to know</p><h2>Frequently Asked Questions</h2></div>
+ <details><summary>How long is the University Pathway Program?</summary><p>The supplied materials describe a six-month program delivered over 24 weeks and fully online.</p></details>
+ <details><summary>What are the three learning tracks?</summary><p>Academic Readiness, Career Exploration, and University Preparation.</p></details>
+ <details><summary>Will the program guarantee admission or a scholarship?</summary><p>No. The program supports preparation and application planning. Admission and scholarship decisions are made by each university according to its own requirements and selection process.</p></details>
+ <details><summary>Does the program guarantee a Conditional Offer Letter within five days?</summary><p>The supplied materials refer to eligible Signature Universities. The five-day statement should be confirmed for the specific university, applicant eligibility, and current process; it should not be treated as a universal guarantee.</p></details>
+ <details><summary>Does the program issue an F-1 visa?</summary><p>No. A U.S. student visa is issued by the U.S. government. The program may provide guidance and preparation, while the admitting institution handles the applicable student documentation.</p></details>
+ <details><summary>What is included in the final portfolio?</summary><p>The materials list a professional resume, personal statement draft, digital portfolio, university application plan, and scholarship readiness profile.</p></details>
+</section>
+
+<section class="cta" id="consult"><div><h2>Ready to Plan Your University Pathway?</h2><p>Talk with USA Program about the learning tracks, partner network, deliverables, and how the program may fit your education goals.</p></div><a class="primary" href="mailto:admissions@example.com?subject=University%20Pathway%20Program%20Consultation">Request Program Consultation</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_programs_university_pathway" model="theme.website.page">
+        <field name="view_id" ref="programs_university_pathway"/>
+        <field name="url">/programs/university-pathway</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

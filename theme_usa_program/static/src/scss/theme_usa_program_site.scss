@@ -1,0 +1,82 @@
+/* Odoo loads Bootstrap, whose reboot restyles bare tags. The pages were drawn on browser defaults, so put those back. */
+:where(.usp){font-size:16px;line-height:normal;color:#000;text-align:left}
+:where(.usp) h1,:where(.usp) h2,:where(.usp) h3,:where(.usp) h4,:where(.usp) h5,:where(.usp) h6,:where(.app-header) h1,:where(.app-header) h2,:where(.app-header) h3,:where(.app-header) h4,:where(.app-header) h5,:where(.app-header) h6,:where(.app-footer) h1,:where(.app-footer) h2,:where(.app-footer) h3,:where(.app-footer) h4,:where(.app-footer) h5,:where(.app-footer) h6{margin:revert;font-size:revert;font-weight:revert;line-height:revert;color:inherit;letter-spacing:normal}
+:where(.usp) p,:where(.usp) ul,:where(.usp) ol,:where(.usp) dl,:where(.usp) dd,:where(.usp) blockquote,:where(.app-header) p,:where(.app-header) ul,:where(.app-header) ol,:where(.app-header) dl,:where(.app-header) dd,:where(.app-header) blockquote,:where(.app-footer) p,:where(.app-footer) ul,:where(.app-footer) ol,:where(.app-footer) dl,:where(.app-footer) dd,:where(.app-footer) blockquote{margin:revert}
+:where(.usp) dt,:where(.usp) b,:where(.usp) strong,:where(.usp) th,:where(.app-header) dt,:where(.app-header) b,:where(.app-header) strong,:where(.app-header) th,:where(.app-footer) dt,:where(.app-footer) b,:where(.app-footer) strong,:where(.app-footer) th{font-weight:revert}
+:where(.usp) label,:where(.app-header) label,:where(.app-footer) label{display:revert;margin:revert}
+:where(.usp) small,:where(.app-header) small,:where(.app-footer) small{font-size:revert}
+:where(.usp) a,:where(.app-header) a,:where(.app-footer) a{color:revert;text-decoration:revert}
+:where(.usp) img,:where(.usp) svg,:where(.app-header) img,:where(.app-header) svg,:where(.app-footer) img,:where(.app-footer) svg{vertical-align:revert}
+:where(.usp) table,:where(.app-header) table,:where(.app-footer) table{border-collapse:revert}
+:where(.usp) th,:where(.app-header) th,:where(.app-footer) th{text-align:revert}
+:where(.usp) td,:where(.usp) th,:where(.usp) tr,:where(.usp) tbody,:where(.usp) thead,:where(.app-header) td,:where(.app-header) th,:where(.app-header) tr,:where(.app-header) tbody,:where(.app-header) thead,:where(.app-footer) td,:where(.app-footer) th,:where(.app-footer) tr,:where(.app-footer) tbody,:where(.app-footer) thead{border:revert}
+:where(.usp) button,:where(.usp) input,:where(.usp) select,:where(.usp) textarea,:where(.app-header) button,:where(.app-header) input,:where(.app-header) select,:where(.app-header) textarea,:where(.app-footer) button,:where(.app-footer) input,:where(.app-footer) select,:where(.app-footer) textarea{font-family:revert;font-size:revert;line-height:revert;border-radius:revert}
+#wrapwrap{overflow:visible}
+#wrapwrap .app-footer h4{font-family:var(--usp-font-display)}
+#wrapwrap .app-footer h4~a{color:#aabbd0}
+#wrapwrap .app-footer h4~a:hover{color:#fff}
+html{scroll-padding-top:84px}
+:where(.usp){font-family:var(--usp-font-body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+:where(.usp) h1,:where(.usp) h2,:where(.usp) h3,:where(.usp) h4{font-family:var(--usp-font-display)}
+:where(.usp) .section-head .eyebrow,:where(.usp) .cta .eyebrow{color:var(--usp-gold-ink)}
+:where(.usp) .hero .eyebrow,:where(.usp) .hero .kicker,:where(.usp) .dark .kicker,:where(.usp) .investment .eyebrow{color:var(--usp-gold)}
+:where(.usp) .hero .eyebrow{font-size:var(--usp-fs-sm)}
+
+.app-header,.app-footer{font-family:var(--usp-font-body);line-height:1.5}
+.app-header a,.app-footer a{text-decoration:none}
+
+.app-header{position:sticky;top:0;z-index:100;height:72px;background:#fff;border-bottom:1px solid var(--usp-line)}
+.app-header-inner{width:#{"min(1180px,calc(100% - 48px))"}
+;height:100%;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.app-logo{display:inline-flex;align-items:center;flex-shrink:0;text-decoration:none}
+.app-logo img{display:block;height:52px;width:auto}
+.app-nav{display:flex;align-items:center;gap:2px}
+.app-nav a{display:block;padding:8px 10px;border-radius:6px;font-size:var(--usp-fs-xs);font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--usp-muted);white-space:nowrap}
+.app-nav a:hover,.app-nav a.active{color:var(--usp-blue)}
+.has-sub{position:relative}
+.app-sub{display:none;position:absolute;top:100%;left:0;min-width:230px;padding:6px;background:var(--usp-white);border:1px solid var(--usp-line);border-radius:var(--usp-r-md);box-shadow:var(--usp-shadow)}
+.has-sub:hover .app-sub,.has-sub:focus-within .app-sub{display:block}
+.app-sub a{font-size:var(--usp-fs-sm);font-weight:600;letter-spacing:0;text-transform:none;color:var(--usp-ink)}
+.app-sub a:hover,.app-sub a[aria-current]{background:var(--usp-pale);color:var(--usp-blue)}
+.app-cta{padding:11px 16px;border-radius:var(--usp-r-sm);background:var(--usp-blue);color:var(--usp-white);font-size:var(--usp-fs-xs);font-weight:700;white-space:nowrap}
+.app-cta:hover{background:var(--usp-navy)}
+.app-menu-btn{display:none;width:42px;height:42px;border:1px solid var(--usp-line);border-radius:var(--usp-r-sm);background:var(--usp-white);color:var(--usp-navy);font-size:20px;cursor:pointer}
+
+.app-footer{background:var(--usp-navy-deep);color:#aabbd0;padding:48px 0 22px;font-size:var(--usp-fs-sm)}
+.app-footer-inner{width:#{"min(1180px,calc(100% - 48px))"}
+;margin:auto}
+.app-foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--usp-space-5)}
+.app-footer .app-logo img{height:56px}
+.app-footer p{max-width:340px;margin:12px 0 0}
+.app-footer h4{margin:0 0 10px;color:var(--usp-white);font-size:var(--usp-fs-xs);letter-spacing:1px;text-transform:uppercase}
+.app-footer h4~a{display:block;margin:7px 0;color:#aabbd0}
+.app-footer h4~a:hover{color:var(--usp-white)}
+.app-copy{margin-top:28px;padding-top:15px;border-top:1px solid #ffffff22;font-size:var(--usp-fs-xs);color:#9fb2c7}
+
+@media(max-width:1080px){
+  .app-menu-btn{display:block}
+  .app-cta{margin-left:auto}
+  .app-nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;max-height:calc(100vh - 72px);overflow:auto;padding:10px 24px 18px;background:var(--usp-white);border-bottom:1px solid var(--usp-line);box-shadow:var(--usp-shadow)}
+  .app-header.open .app-nav{display:flex}
+  .app-sub{display:block;position:static;min-width:0;padding:0 0 6px 14px;border:0;box-shadow:none}
+}
+@media(max-width:700px){.app-foot-grid{grid-template-columns:1fr 1fr}
+.app-foot-grid>div:first-child{grid-column:1/-1}
+}
+.app-nav .app-nav-cta{display:none}
+@media(max-width:480px){
+  .app-header-inner,.app-footer-inner{width:calc(100% - 30px)}
+  .app-logo img{height:44px}
+  .app-cta{display:none}
+  .app-nav .app-nav-cta{display:block;margin-top:10px;padding:12px;border-radius:var(--usp-r-sm);background:var(--usp-blue);color:var(--usp-white);text-align:center}
+  .app-nav .app-nav-cta:hover{color:var(--usp-white);background:var(--usp-navy)}
+}
+@media(max-width:480px){:where(.usp) .cta a.primary{white-space:normal;text-align:center}
+}
+:where(.usp) .field.has-phone-code{display:grid;grid-template-columns:auto 1fr;column-gap:8px}
+:where(.usp) .field.has-phone-code label{grid-column:1/-1}
+:where(.usp) .field .phone-code{position:relative;display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid #dce4ed;border-radius:7px;background:#fff;font-size:13px}
+:where(.usp) .field .phone-code:after{content:"";width:6px;height:6px;border:solid #53657a;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+:where(.usp) .field .phone-code:focus-within{outline:2px solid #102b50;outline-offset:1px}
+:where(.usp) .field .phone-code select{position:absolute;inset:0;width:100%;height:100%;padding:0;opacity:0;cursor:pointer}
+:where(.usp) .field.has-phone-code input[type=tel]{min-width:0}

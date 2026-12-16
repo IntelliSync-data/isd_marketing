@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="universities_mst" name="Missouri S&amp;T | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-university-detail"><div class="w crumb"><a href="/">Home</a>　›　<a href="/choose#university-search">Universities</a>　›　Missouri S&amp;T</div>
+<div class="hero"><div class="w hg"><div><div class="ey">TIER 1 · COST-OPTIMIZED · #191 NATIONAL</div><h1>Missouri S&amp;T</h1><div>⌖ Rolla, Missouri, United States (Midwest)</div><div class="tags"><span>Public University</span><span>Undergraduate &amp; Graduate</span><span>#191 National</span></div><p>Explore academic programs (Engineering · Computing · Materials Science · STEM), estimated annual costs ($40,259), and admission pathways at Missouri S&amp;T.</p><a class="usp-btn" href="#programs">Explore Programs</a>　<a class="usp-btn" href="#consult" style="background:white;color:#102b50">Get Consultation</a></div><div class="campus" style="height:260px;background:linear-gradient(0deg,#102b5066,#102b5008),url(/theme_usa_program_site/static/src/img/universities/mst-havener.jpg) center/cover no-repeat"><div class="cap">CAMPUS · ROLLA, MISSOURI</div></div></div></div>
+<div class="tabs"><div class="w" style="display:flex;gap:24px"><a href="#overview">OVERVIEW</a><a href="#programs">PROGRAMS</a><a href="#costs">TUITION &amp; COSTS</a><a href="#scholarships">SCHOLARSHIPS</a><a href="#admission">ADMISSION</a><a href="#apply">HOW TO APPLY</a><a href="#location">LOCATION</a></div></div>
+<div class="w layout"><div class="usp-main content">
+<section id="overview">
+<h2>About the University</h2>
+<p class="intro">Get to know the university, its academic environment, and the student experience.</p>
+<div class="about-grid">
+  <div class="about-copy">
+    <p><b style="color:#102b50">A place to learn, explore, and grow.</b></p>
+    <p>Missouri S&amp;T is a public partner institution located in Rolla, Missouri (Midwest region), recognized as #191 National.</p>
+    <p>Students can explore a range of academic disciplines, connect with campus communities, and access learning and support resources throughout their university journey.</p>
+    <div class="about-highlights">
+      <div class="about-highlight"><b>Rolla, Missouri</b><span>Campus location (Midwest)</span></div>
+      <div class="about-highlight"><b>Public University</b><span>Institution type</span></div>
+      <div class="about-highlight"><b>#191 National</b><span>Recognition / Pathway</span></div>
+      <div class="about-highlight"><b>Undergraduate &amp; Graduate</b><span>Study levels</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="about-art" style="border-radius:12px;overflow:hidden;border:1px solid #dbe4ee">
+      <img src="/theme_usa_program_site/static/src/img/universities/mst-building.jpg" alt="Missouri S&amp;T building at sunset" style="width:100%;height:300px;object-fit:cover;display:block"/>
+    </div>
+    <p class="about-caption">Missouri S&amp;T · Rolla, Missouri</p>
+  </div>
+</div>
+<div class="notice">Annual cost estimates and program details for Missouri S&amp;T are compiled from USA Program partner materials and are subject to confirmation by the university.</div>
+</section>
+<section id="programs"><h2>Academic Programs</h2><p class="intro">Explore areas of study and available degree programs.</p><div class="program-visual"><figure><img src="/theme_usa_program_site/static/src/img/students-collaborating.jpg" alt="Students collaborating"/><figcaption>Business &amp; Management</figcaption></figure><figure><img src="/theme_usa_program_site/static/src/img/universities/mst-workshop.jpg" alt="Missouri S&amp;T student in an engineering workshop"/><figcaption>Engineering</figcaption></figure><figure><img src="/theme_usa_program_site/static/src/img/universities/mst-hero.jpg" alt="Missouri S&amp;T student in a laboratory"/><figcaption>Science &amp; Research</figcaption></figure></div><div class="fields"><div class="field"><b>Engineering</b><span>Undergraduate &amp; Graduate pathways</span></div><div class="field"><b>Computing</b><span>Undergraduate &amp; Graduate pathways</span></div><div class="field"><b>Materials Science</b><span>Undergraduate &amp; Graduate pathways</span></div><div class="field"><b>STEM</b><span>Undergraduate &amp; Graduate pathways</span></div></div><div class="notice">Program availability and admission criteria are confirmed directly with Missouri S&amp;T.</div></section>
+<section id="costs"><h2>Tuition &amp; Estimated Costs</h2><p class="intro">Plan your budget by understanding university expenses and living costs.</p><div class="visual-row"><img src="/theme_usa_program_site/static/src/img/universities/mst-dorm.jpg" alt="Missouri S&amp;T residence hall room"/><img src="/theme_usa_program_site/static/src/img/universities/mst-residence-hall.jpg" alt="Missouri S&amp;T residence hall tower"/></div><b style="font-size:12px;color:#102b50">University Expenses · Per academic year</b><table class="usp-table"><tr><th>Expense</th><th>Estimated Cost</th></tr><tr><td>Tuition (Per academic year)</td><td>$19,844</td></tr><tr><td>Other Required Fees</td><td>$6,123</td></tr></table><br/><b style="font-size:12px;color:#102b50">Living Expenses · Per academic year</b><table class="usp-table"><tr><th>Expense</th><th>Estimated Cost</th></tr><tr><td>Housing / Accommodation</td><td>$11,792 (incl. meal)</td></tr><tr><td>Meal Plan</td><td>Included in housing</td></tr><tr><td>Health Insurance</td><td>$2,500</td></tr></table><div class="total"><span>Estimated Total Annual Cost</span><span>$40,259 / year</span></div><div class="notice">Annual estimates (USD) compiled from USA Program partner materials. Subject to change by Missouri S&amp;T.</div></section>
+<section id="scholarships"><h2>Scholarship Opportunities</h2><p class="intro">Review scholarships that may be available to eligible international students.</p><div class="scholar-visual"><img src="/theme_usa_program_site/static/src/img/graduation.jpg" alt="Students at a university event"/><div><b>Explore financial support</b><p>Scholarship opportunities, award values and eligibility depend on each university and academic year.</p></div></div><div class="scholar"><b>International Student Scholarship</b><p>Verified award amount, eligibility, deadline and renewal conditions should appear here.</p><span class="pill">Study level varies</span><span class="pill">Eligibility varies</span><span class="pill">Deadline TBC</span></div><div class="notice">Illustrative card only, not a confirmed scholarship offer.</div></section>
+<section id="admission"><h2>Admission Requirements</h2><p class="intro">Requirements differ by degree level and academic program.</p><div class="reqs"><div class="req"><h3>Undergraduate</h3><ul><li>High school completion credential</li><li>Academic transcripts</li><li>English proficiency evidence, if required</li><li>Passport and application documents</li><li>Program-specific requirements</li></ul></div><div class="req"><h3>Graduate</h3><ul><li>Recognized bachelor's degree</li><li>University transcripts</li><li>English proficiency evidence, if required</li><li>Resume, statement or references if required</li><li>Program-specific requirements</li></ul></div></div><div class="notice">General layout only. Replace with current official admission policy.</div></section>
+<section id="apply"><h2>How to Apply</h2><p class="intro">A simple overview of the application journey.</p><img class="section-visual" src="/theme_usa_program_site/static/src/img/classroom.jpg" alt="Students in a classroom"/><div class="steps"><div><b>01</b>Choose a program</div><div><b>02</b>Prepare documents</div><div><b>03</b>Submit application</div><div><b>04</b>University review</div><div><b>05</b>Admission decision</div></div></section>
+<section id="location"><h2>Location &amp; Campus Life</h2><p class="intro">Help students picture where they may study and live.</p><div class="visual-row"><img src="/theme_usa_program_site/static/src/img/universities/mst-2.jpg" alt="Students relaxing in hammocks on campus"/><img src="/theme_usa_program_site/static/src/img/universities/mst-3.jpg" alt="Missouri S&amp;T students in a chemistry lab"/></div><div class="fact"><b>Rolla, Missouri, United States (Midwest)</b><p class="desc">Campus map, transport information, accommodation and student-life photos can be displayed here.</p></div></section>
+</div><aside class="side" id="consult"><h3>Interested in this university?</h3><p>Tell us about your study goals. Our team can help you explore programs, admission requirements, costs and scholarship options.</p><a class="usp-btn" href="mailto:info@example.com?subject=University%20Consultation">Get University Consultation</a><a class="usp-btn light" href="#scholarships">Explore Scholarships</a><hr/><small>AT A GLANCE</small><dl class="glance"><dt>Location</dt><dd>Rolla, Missouri</dd><dt>Study levels</dt><dd>Undergraduate &amp; Graduate</dd><dt>Tuition</dt><dd>$19,844/yr</dd><dt>Est. Total</dt><dd>$40,259/yr</dd></dl></aside></div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_universities_mst" model="theme.website.page">
+        <field name="view_id" ref="universities_mst"/>
+        <field name="url">/universities/mst</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

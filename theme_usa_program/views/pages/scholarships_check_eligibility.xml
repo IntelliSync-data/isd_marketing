@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="scholarships_check_eligibility" name="Scholarship Eligibility Checker | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-check-eligibility"><section class="hero"><div class="usp-container"><p class="eyebrow">Know your opportunities</p><h1>Discover Which Scholarships You May Qualify For</h1><p>Share your academic background and study preferences to explore scholarship opportunities that may align with your profile.</p><div class="hero-note"><span>Personalized scholarship matching</span><span>Understand eligibility criteria</span><span>Explore your next steps</span></div></div></section>
+<div class="usp-main usp-container">
+<section id="checker">
+ <div class="intro"><h2>Scholarship Eligibility Assessment</h2><p>Complete the information below. You can leave optional fields blank if you are not sure yet.</p></div>
+ <div class="usp-progress"><div class="step active"/><div class="step active"/><div class="step active"/><div class="step active"/></div>
+ <form id="eligibilityForm">
+  <section class="form-card"><div class="section-head"><div class="number">01</div><div><h3>Academic Background</h3><p>Tell us about your current education and academic performance.</p></div></div>
+   <div class="grid">
+    <div class="field"><label for="education">CURRENT EDUCATION LEVEL *</label><select id="education" required=""><option value="">Select education level</option><option>High School</option><option>Undergraduate</option><option>Graduate</option></select></div>
+    <div class="field"><label for="year">CURRENT GRADE / YEAR</label><select id="year"><option value="">Select grade or year</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option><option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Completed undergraduate</option><option>Other</option></select></div>
+    <div class="field"><label for="gpa">CURRENT GPA / AVERAGE *</label><input id="gpa" type="number" min="0" max="100" step="0.01" placeholder="e.g. 3.5 or 8.5" required=""/><div class="hint">Enter your score using the scale selected next to it.</div></div>
+    <div class="field"><label for="scale">GPA SCALE *</label><select id="scale" required=""><option value="">Select GPA scale</option><option value="4">4.0 scale</option><option value="10">10.0 scale</option><option value="100">100-point scale</option></select></div>
+    <div class="field"><label for="graduation">EXPECTED / ACTUAL GRADUATION YEAR</label><select id="graduation"><option value="">Select year</option><option>2026</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option><option>Already graduated</option></select></div>
+   </div>
+  </section>
+  <section class="form-card"><div class="section-head"><div class="number">02</div><div><h3>English Proficiency</h3><p>Share your current English test status, if available.</p></div></div>
+   <div class="grid">
+    <div class="field"><label for="test">ENGLISH TEST</label><select id="test"><option value="">Select test status</option><option value="IELTS">IELTS</option><option value="TOEFL">TOEFL iBT</option><option value="Duolingo">Duolingo English Test</option><option value="Other">Other</option><option value="None">Not taken yet</option></select></div>
+    <div class="field"><label for="score">ENGLISH TEST SCORE</label><input id="score" type="text" placeholder="e.g. IELTS 6.5 / TOEFL 90"/></div>
+   </div>
+  </section>
+  <section class="form-card"><div class="section-head"><div class="number">03</div><div><h3>Study Preferences</h3><p>Choose the type of program and study destination you are interested in.</p></div></div>
+   <div class="grid">
+    <div class="field"><label for="level">INTENDED STUDY LEVEL *</label><select id="level" required=""><option value="">Select study level</option><option>Undergraduate</option><option>Graduate</option></select></div>
+    <div class="field"><label for="major">INTENDED MAJOR / FIELD *</label><select id="major" required=""><option value="">Select academic field</option><option>Business</option><option>Engineering</option><option>Computer Science</option><option>Arts &amp; Humanities</option><option>Education</option><option>Health Sciences</option><option>Undecided / Other</option></select></div>
+    <div class="field"><label for="state">PREFERRED LOCATION</label><select id="state"><option value="">Any state</option></select></div>
+    <div class="field"><label for="university">PREFERRED UNIVERSITY</label><select id="university"><option value="">No preference</option></select></div>
+   </div>
+  </section>
+  <section class="form-card"><div class="section-head"><div class="number">04</div><div><h3>Scholarship Preferences</h3><p>Help us understand the type of financial support you are looking for.</p></div></div>
+   <div class="grid">
+    <div class="field"><label for="type">SCHOLARSHIP TYPE</label><select id="type"><option value="">Any scholarship type</option><option>Merit-based</option><option>Need-based</option><option>Departmental</option></select></div>
+    <div class="field"><label for="award">DESIRED AWARD AMOUNT</label><select id="award"><option value="">Any award amount</option><option value="5000">Under $5,000</option><option value="10000">$5,000 – $10,000</option><option value="20000">$10,000 – $20,000</option><option value="20001">$20,000+</option></select></div>
+    <div class="field"><label for="intake">INTENDED INTAKE</label><select id="intake"><option value="">Select intake</option><option>Fall 2027</option><option>Spring 2028</option><option>Fall 2028</option><option>Not decided</option></select></div>
+   </div>
+   <div class="form-actions"><button type="button" class="secondary" id="clearBtn">Clear form</button><button type="submit" class="primary">Find My Scholarship Matches →</button></div>
+   <p class="privacy">Your information is used in this demo only to generate sample matching results. Connect this form to your secure student database before collecting real student information.</p>
+  </section>
+ </form>
+</section>
+<section class="results" id="resultsSection">
+ <div class="result-banner"><h2>Your Scholarship Matching Results</h2><p>Based on the information you provided, here are opportunities whose published criteria may align with your profile.</p><div class="result-stats"><div class="stat"><strong id="matchTotal">0</strong>Potential matches</div><div class="stat"><strong id="reviewTotal">0</strong>Need more information</div><div class="stat"><strong id="noTotal">0</strong>Criteria not matched</div></div></div>
+ <div class="group"><div class="group-title"><h3>Potential Matches</h3><span class="pill">Review these opportunities</span></div><div id="matches"/></div>
+ <div class="group"><div class="group-title"><h3>Additional Requirements</h3><span class="pill amber">More information needed</span></div><div id="review"/></div>
+ <div class="group" id="noGroup"><div class="group-title"><h3>Criteria Not Matched</h3></div><div id="notMatched"/></div>
+ <div class="result-disclaimer"><strong>Important:</strong> These results are an initial comparison against sample criteria, not an admission or scholarship decision. A “Potential Match” does not guarantee eligibility or an award. Universities make final decisions and may apply additional requirements.</div>
+ <div class="form-actions"><button class="secondary" id="editBtn">← Edit My Information</button><button class="primary" onclick="window.print()">Print My Results</button><a class="primary" href="/scholarships/matching-results">View Matching Results →</a></div>
+</section>
+<section class="cta" id="consult"><div><h3>Need Help Understanding Your Options?</h3><p>Our team can help you review scholarship criteria and plan your next steps toward studying in the United States.</p></div><a class="primary" href="mailto:admissions@example.com?subject=Scholarship%20Eligibility%20Consultation">Get Free Consultation</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_scholarships_check_eligibility" model="theme.website.page">
+        <field name="view_id" ref="scholarships_check_eligibility"/>
+        <field name="url">/scholarships/check-eligibility</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

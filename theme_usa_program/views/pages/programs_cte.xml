@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="programs_cte" name="Career &amp; Technical Education (CTE) | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-cte"><section class="hero"><div class="usp-container hero-grid"><div><p class="eyebrow">Career-ready learning</p><h1>Build Skills. Earn Credentials. Explore Your Career.</h1><p class="desc">Career &amp; Technical Education (CTE) gives students the opportunity to explore career pathways, develop practical knowledge, and work toward industry-recognized certifications through digital coursework.</p><div class="actions"><a class="primary" href="#catalog">Explore Course Areas</a><a class="outline" href="#consult">Request CTE Consultation</a></div></div><div class="hero-panel"><div class="label">CTE PROGRAM AT A GLANCE</div><h2>Practical learning designed to connect education with career pathways.</h2><div class="stats"><div class="stat"><strong>320+</strong><span>Digital courses / courseware</span></div><div class="stat"><strong>43</strong><span>Career pathways</span></div><div class="stat"><strong>102</strong><span>U.S. industry certifications targeted</span></div><div class="stat"><strong>1–9</strong><span>Months per course · varies by units</span></div></div></div></div></section>
+
+<div class="usp-main usp-container">
+<section class="section"><div class="section-head"><p class="eyebrow">Program overview</p><h2>What Is Career &amp; Technical Education?</h2><p>CTE is presented as a career-ready learning program that helps students explore career options and build technical knowledge and skills toward industry-recognized certification.</p></div>
+<div class="grid3">
+ <article class="usp-card"><span class="stepno">01 · EXPLORE</span><h3>Explore the Possibilities</h3><p>Browse a digital course library described in the materials as offering 320+ courseware options across 43 career pathways and 57 career tracks.</p></article>
+ <article class="usp-card"><span class="stepno">02 · PREPARE &amp; STUDY</span><h3>Learn Through Digital Coursework</h3><p>Course components may include lessons, activities, discussions, assessments, videos, slideshows, flashcards, podcasts, and literacy-language translations.</p></article>
+ <article class="usp-card"><span class="stepno">03 · PURSUE</span><h3>Work Toward Certification</h3><p>Students select courses and may pursue relevant industry-endorsed certification exams, further education, or career opportunities.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">CTE at a glance</p><h2>Explore a Broad Range of Career Options</h2><p>Key figures stated in the supplied CTE materials.</p></div><div class="statsbar">
+ <div class="metric"><strong>320+</strong><span>Courses / courseware options</span></div>
+ <div class="metric"><strong>43</strong><span>Career pathways</span></div>
+ <div class="metric"><strong>57</strong><span>Career tracks</span></div>
+ <div class="metric"><strong>102</strong><span>Industry certifications referenced</span></div>
+</div><div class="notice">The materials describe preparation for 102 nationally recognized U.S. industry certifications. Actual certification eligibility, exam requirements, exam fees, and award decisions depend on the relevant certifying organization.</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Career fields</p><h2>Explore Different Industry Areas</h2><p>The supplied materials identify the following broad fields and certification clusters.</p></div><div class="fields">
+ <article class="field"><h3>Information Technology &amp; STEM</h3><p>Examples include IT fundamentals, networking, cybersecurity, web development, and related technology skills.</p></article>
+ <article class="field"><h3>Health Science</h3><p>Examples include health science foundations, medical terminology, nursing fundamentals, and healthcare-related learning.</p></article>
+ <article class="field"><h3>Business, Management &amp; Marketing</h3><p>Examples include accounting, business information management, entrepreneurship, marketing, and office applications.</p></article>
+ <article class="field"><h3>Hospitality &amp; Tourism</h3><p>Career-focused learning related to hospitality, tourism, and service environments.</p></article>
+ <article class="field"><h3>Manufacturing</h3><p>Technical learning and certification pathways connected with manufacturing skills.</p></article>
+ <article class="field"><h3>Agriscience</h3><p>Course examples include principles of agriculture, food, natural resources, and horticulture-related topics.</p></article>
+ <article class="field"><h3>Education &amp; Training</h3><p>Examples include child development, early childhood education, and related learning areas.</p></article>
+ <article class="field"><h3>Employability Skills</h3><p>Coursework and credentials related to workplace readiness and employability.</p></article>
+ <article class="field"><h3>Other Career Clusters</h3><p>Additional course areas may include creative media, personal services, and other career-oriented topics.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Learning journey</p><h2>From Exploring to Pursuing a Credential</h2><p>The three-stage process described in the Academy's CTE presentation.</p></div><div class="timeline">
+ <article class="phase"><div class="circle">1</div><h3>Explore the Possibilities</h3><p>Discover course options and identify areas that match your interests.</p><ul><li>Explore 320+ courseware options.</li><li>Review career pathways and tracks.</li><li>Choose a career area to investigate.</li></ul></article>
+ <article class="phase"><div class="circle">2</div><h3>Prepare &amp; Study</h3><p>Complete digital course components and build relevant knowledge.</p><ul><li>Lessons and learning activities.</li><li>Discussions and assessments.</li><li>Videos, slideshows, flashcards, and podcasts.</li></ul></article>
+ <article class="phase"><div class="circle">3</div><h3>Pursue</h3><p>Use the learning as preparation for further study, certification, or career development.</p><ul><li>Select relevant certification pathway.</li><li>Review exam eligibility and requirements.</li><li>Plan next education or career steps.</li></ul></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Course duration</p><h2>How Long Does a CTE Course Take?</h2><p>The supplied materials estimate completion time based on course units. Actual time may vary by course and student pace.</p></div><div class="duration"><div class="duration-grid">
+ <div class="duration-card"><strong>6 units</strong><span>40–50 hours</span><small>Estimated 1–3 months</small></div>
+ <div class="duration-card"><strong>8 units</strong><span>60–70 hours</span><small>Estimated 3–5 months</small></div>
+ <div class="duration-card"><strong>10 units</strong><span>80–90 hours</span><small>Estimated 6–8 months</small></div>
+ <div class="duration-card"><strong>12 units</strong><span>100–110 hours</span><small>Estimated 8–9 months</small></div>
+</div></div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Certification landscape</p><h2>Certification Areas</h2><p>The certification summary supplied by the Academy groups its 102 referenced certifications into the following clusters.</p></div><div class="cert-grid">
+ <article class="cert"><div class="count">30</div><h3>Information Technology + STEM</h3><p>Mid-pathway and industry certifications across technology and STEM areas.</p></article>
+ <article class="cert"><div class="count">27</div><h3>Health Science</h3><p>Certification areas connected with health science and healthcare careers.</p></article>
+ <article class="cert"><div class="count">25</div><h3>Business Management, Administration + Marketing</h3><p>Business, office administration, management, and marketing credentials.</p></article>
+ <article class="cert"><div class="count">20</div><h3>Other Clusters</h3><p>Examples include agriscience, education, hospitality, manufacturing, and employability skills.</p></article>
+</div><div class="notice">Counts above are reproduced from the supplied certification summary (30 + 27 + 25 + 20 = 102). They are not a guarantee that every certification is available to every student or included in course tuition.</div></section>
+
+<section class="section" id="catalog"><div class="section-head"><p class="eyebrow">Explore course options</p><h2>Sample CTE Course Catalog</h2><p>Browse examples visible in the supplied course catalog images. This is a sample, not the full 320+ course library.</p></div>
+<div class="catalog"><div class="catalog-top"><p>Use the category filters or search to explore sample courses.</p><input class="search" id="courseSearch" type="search" placeholder="Search sample courses…"/></div>
+<div class="filters"><button class="filter active" data-filter="all">All examples</button><button class="filter" data-filter="it">IT &amp; STEM</button><button class="filter" data-filter="health">Health Science</button><button class="filter" data-filter="business">Business</button><button class="filter" data-filter="other">Other fields</button></div>
+<div class="course-grid" id="courseGrid">
+ <article class="course" data-cat="health"><span class="category">Health Science</span><h4>Anatomy and Physiology 1a</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="it"><span class="category">IT &amp; STEM</span><h4>Principles of Information Technology 1a</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="health"><span class="category">Health Science</span><h4>Health Science Foundations 1a</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="other"><span class="category">Other fields</span><h4>Cosmetology 3b</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="business"><span class="category">Business</span><h4>Business Information Management 1a</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="it"><span class="category">IT &amp; STEM</span><h4>Network Security Fundamentals 1a</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="it"><span class="category">IT &amp; STEM</span><h4>Web Development 1a</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="other"><span class="category">Other fields</span><h4>Renewable Technologies</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="other"><span class="category">Other fields</span><h4>Creative Writing</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="business"><span class="category">Business</span><h4>Entrepreneurship</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="health"><span class="category">Health Science</span><h4>Medical Terminology 1a</h4><p>Sample course shown in the catalog.</p></article>
+ <article class="course" data-cat="it"><span class="category">IT &amp; STEM</span><h4>Cybersecurity 1a</h4><p>Sample course shown in the catalog.</p></article>
+</div><p class="empty" id="emptyState">No sample courses match your search.</p>
+</div>
+<div class="notice">Course titles and catalog availability should be reconfirmed with I.Can.Do.It.Academy. The exact course list, prerequisites, units, certification alignment, and enrollment availability may vary.</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Program entry pathway</p><h2>How to Get Started</h2><p>The supplied presentation states that students can choose eight CTE courses after completing both levels of the intensive Academic English course. Confirm the current entry policy with the Academy.</p></div>
+<div class="grid3">
+ <article class="usp-card"><span class="stepno">STEP 01</span><h3>Complete Academic English</h3><p>Complete both levels of the intensive Academic English course, as described in the supplied materials.</p></article>
+ <article class="usp-card"><span class="stepno">STEP 02</span><h3>Select CTE Courses</h3><p>Choose up to the stated eight CTE courses in areas that align with your interests and goals, subject to current program rules.</p></article>
+ <article class="usp-card"><span class="stepno">STEP 03</span><h3>Study &amp; Plan Your Next Step</h3><p>Complete course requirements and review relevant certification exams or further learning opportunities.</p></article>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">Important details</p><h2>What to Confirm Before Enrollment</h2></div><div class="grid3">
+ <article class="usp-card"><h3>Course Selection</h3><p>Confirm whether eight courses are included, how course units are assigned, and whether prerequisites apply.</p></article>
+ <article class="usp-card"><h3>Certification Exams</h3><p>Confirm which courses align with which certifications, exam eligibility, exam providers, fees, and testing arrangements.</p></article>
+ <article class="usp-card"><h3>Costs &amp; Completion</h3><p>Confirm tuition, any additional materials or exam fees, access period, completion policy, and certificate issuance.</p></article>
+</div><div class="notice"><strong>Important:</strong> Completing a CTE course does not automatically mean a student has earned an industry certification. Certification may require a separate exam or assessment administered under the certifying organization's rules.</div></section>
+
+<section class="section faq"><div class="section-head"><p class="eyebrow">Need to know</p><h2>Frequently Asked Questions</h2></div>
+ <details><summary>What does CTE stand for?</summary><p>CTE stands for Career &amp; Technical Education. The program is presented as career-oriented digital learning that helps students explore pathways and prepare for industry-related credentials.</p></details>
+ <details><summary>How many courses are available?</summary><p>The supplied materials describe more than 320 courses or courseware options across 43 career pathways and 57 career tracks.</p></details>
+ <details><summary>How long does a course take?</summary><p>The supplied estimates range from 40–50 hours for a six-unit course to 100–110 hours for a twelve-unit course, with estimated completion periods from one to nine months.</p></details>
+ <details><summary>Does completing a course guarantee an industry certification?</summary><p>No. Students may need to meet separate eligibility requirements and pass an exam or assessment set by the relevant certification organization.</p></details>
+ <details><summary>How many CTE courses can students choose?</summary><p>The supplied presentation says students can choose eight CTE courses after completing both levels of the intensive Academic English course. Confirm current enrollment terms with the Academy.</p></details>
+ <details><summary>Can CTE help with future employment?</summary><p>The program is designed to build career-related knowledge and prepare students to pursue relevant certifications or further education. Employment outcomes are not guaranteed.</p></details>
+</section>
+
+<section class="cta" id="consult"><div><h2>Find a CTE Pathway That Matches Your Goals</h2><p>Talk with USA Program about course areas, entry requirements, certification options, course duration, and current program costs.</p></div><a class="primary" href="mailto:admissions@example.com?subject=CTE%20Program%20Consultation">Request CTE Consultation</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_programs_cte" model="theme.website.page">
+        <field name="view_id" ref="programs_cte"/>
+        <field name="url">/programs/cte</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

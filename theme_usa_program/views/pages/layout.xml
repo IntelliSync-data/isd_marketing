@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Header and footer of the site, in place of Odoo's own. The menu is
+         written out here: edit this view to change it, the website menu
+         editor does not feed it. -->
+    <template id="layout" inherit_id="website.layout" name="USA Program Site Layout" priority="99">
+        <xpath expr="//head" position="inside">
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;500;600;700;800&amp;display=swap"/>
+        </xpath>
+        <xpath expr="//header[@id='top']" position="replace">
+            <header class="app-header" id="top"><div class="app-header-inner">
+<a class="app-logo" href="/"><img src="/theme_usa_program_site/static/src/img/logo.png" alt="USA Program"/></a>
+<nav class="app-nav" id="app-nav" aria-label="Main"><a href="/">Home</a><div class="has-sub"><a href="/#universities">Universities</a><div class="app-sub"><a href="/#universities">Explore Universities</a><a href="/choose#university-search">All Universities</a></div></div><div class="has-sub"><a href="/#scholarships">Scholarships</a><div class="app-sub"><a href="/scholarships/find-scholarships">Find Scholarships</a><a href="/scholarships/check-eligibility">Check Eligibility</a><a href="/scholarships/matching-results">Matching Results</a><a href="/scholarships/plan-application">Plan Your Application</a></div></div><div class="has-sub"><a href="/#programs">Programs</a><div class="app-sub"><a href="/programs/dual-diploma">Dual Diploma</a><a href="/programs/academic-english">Academic English</a><a href="/programs/university-pathway">University Pathway</a><a href="/programs/cte">Career &amp; Technical Education</a></div></div><div class="has-sub"><a href="/#how">How It Works</a><div class="app-sub"><a href="/choose">01 · Choose</a><a href="/apply">02 · Apply</a><a href="/prepare">03 · Prepare</a></div></div><div class="has-sub"><a href="/#contact">Contact</a><div class="app-sub"><a href="/#contact">Contact Us</a><a href="/global-contacts">Global Contacts</a><a href="/global-contacts#partners">Become a Partner</a></div></div><a class="app-nav-cta" href="/#contact">Get Free Consultation</a></nav>
+<a class="app-cta" href="/#contact">Get Free Consultation</a>
+<button class="app-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="app-nav">☰</button>
+</div><ul class="top_menu d-none"/></header>
+        </xpath>
+        <xpath expr="//footer[@id='bottom']" position="replace">
+            <footer id="bottom" class="app-footer o_footer" data-name="Footer" t-if="not no_footer"><div class="app-footer-inner"><div class="app-foot-grid">
+<div><a class="app-logo" href="/"><img src="/theme_usa_program_site/static/src/img/logo-footer.png" alt="USA Program"/></a><p>Helping students explore educational opportunities and prepare for their future in the United States.</p></div>
+<div><h4>Explore</h4><a href="/#universities">Universities</a><a href="/scholarships/find-scholarships">Find Scholarships</a><a href="/scholarships/check-eligibility">Check Eligibility</a><a href="/scholarships/plan-application">Plan Your Application</a></div>
+<div><h4>Programs</h4><a href="/programs/dual-diploma">Dual Diploma</a><a href="/programs/academic-english">Academic English</a><a href="/programs/university-pathway">University Pathway</a><a href="/programs/cte">CTE</a></div>
+<div><h4>Your Journey</h4><a href="/choose">Choose</a><a href="/apply">Apply</a><a href="/prepare">Prepare</a><a href="/global-contacts">Global Contacts</a><a href="/global-contacts#partners">Partner with Us</a><a href="/#contact">Contact Us</a></div>
+</div><div class="app-copy">© 2026 USA Program. All Rights Reserved. · University and scholarship information is subject to confirmation.</div></div></footer>
+        </xpath>
+    </template>
+</odoo>

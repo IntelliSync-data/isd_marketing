@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="apply" name="Apply to U.S. Universities | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-apply"><section class="hero"><div class="usp-container hero-grid">
+<div><p class="eyebrow">YOUR JOURNEY · STEP 02</p><h1>Apply to Your Future University.</h1><p class="usp-lead">Turn your university shortlist into an application. Understand admission requirements, prepare your documents, submit your application, and follow the university's decision.</p><div class="hero-actions"><a class="usp-btn" href="#application-steps">Explore Application Steps →</a><a class="ghost" href="#consult">Get Application Guidance</a></div></div>
+<aside class="hero-panel"><span class="mini">STAGE 02 · APPLY</span><h2>From preparation to an admission decision.</h2><p>Each university sets its own admission criteria, required documents, application process, and decision timeline.</p><div class="chips"><span class="chip">Requirements</span><span class="chip">Documents</span><span class="chip">Submission</span><span class="chip">Decision</span></div></aside>
+</div></section>
+
+<div class="usp-main usp-container">
+<section class="section"><div class="section-head"><p class="eyebrow">THE BIG PICTURE</p><h2>Your Journey to the USA</h2><p>Apply is the second stage of the journey. First choose a university; after receiving an admission decision, prepare for the student visa process and your move to the United States.</p></div>
+<div class="stagebar">
+<a class="stage" href="/choose"><small>STEP 01</small><strong>Choose</strong><span>University discovery · Programs · Scholarships</span></a>
+<a class="stage current" href="/apply"><small>STEP 02</small><strong>Apply</strong><span>Admission requirements · Documents · Submission</span></a>
+<a class="stage" href="/prepare"><small>STEP 03</small><strong>Prepare</strong><span>Student visa · Interview · Travel &amp; arrival</span></a>
+</div></section>
+
+<section class="section" id="application-steps"><div class="section-head"><p class="eyebrow">APPLICATION PROCESS</p><h2>Four Steps to Apply</h2><p>Work through the university's official requirements and keep track of each application milestone.</p></div>
+<div class="steps">
+<article class="step"><div class="num">01</div><div class="step-body"><h3>Review Admission Requirements</h3><p>Understand what each university and program expects before you apply.</p><ul><li>Academic qualifications and transcripts</li><li>English proficiency requirements</li><li>Program-specific prerequisites</li><li>Application deadlines and intake dates</li></ul></div></article>
+<article class="step"><div class="num">02</div><div class="step-body"><h3>Prepare Your Documents</h3><p>Gather and check the documents required for your application.</p><ul><li>Academic transcripts and certificates</li><li>Passport and personal information</li><li>English test results, if required</li><li>Personal statement, résumé, or recommendations, if required</li></ul></div></article>
+<article class="step"><div class="num">03</div><div class="step-body"><h3>Submit Your Application</h3><p>Complete the university's application process and provide any additional information requested.</p><ul><li>Complete the online application form</li><li>Upload or send required documents</li><li>Pay application fees, if applicable</li><li>Save confirmation and application details</li></ul></div></article>
+<article class="step"><div class="num">04</div><div class="step-body"><h3>Receive an Admission Decision</h3><p>Follow the application status and review the university's official decision.</p><ul><li>Track emails and application portal updates</li><li>Respond to requests for additional documents</li><li>Review offer conditions and deadlines</li><li>Confirm enrollment if you choose to accept</li></ul></div></article>
+</div></section>
+
+<section class="section" id="checklist"><div class="section-head"><p class="eyebrow">GET ORGANIZED</p><h2>Application Preparation Checklist</h2><p>Use this checklist as a starting point. Your final document list depends on the university, degree level, and intended program.</p></div>
+<div class="two">
+<article class="panel"><h3>Academic &amp; Personal Documents</h3><ul class="checklist"><li><span class="check">✓</span>Academic transcripts and school records</li><li><span class="check">✓</span>Graduation certificate or proof of current study</li><li><span class="check">✓</span>Valid passport information</li><li><span class="check">✓</span>English proficiency evidence, if required</li><li><span class="check">✓</span>Personal statement or essay, if required</li></ul></article>
+<article class="panel"><h3>Program-Specific Materials</h3><ul class="checklist"><li><span class="check">✓</span>Résumé or activity list, if requested</li><li><span class="check">✓</span>Letters of recommendation, if requested</li><li><span class="check">✓</span>Portfolio, audition, or writing sample, if applicable</li><li><span class="check">✓</span>Additional forms required by the department</li><li><span class="check">✓</span>Application fee or fee-waiver information</li></ul></article>
+</div>
+<div class="notice"><strong>Important:</strong> This is a general planning checklist, not a universal document requirement. Always follow the current instructions published by the university and the specific program.</div>
+</section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">WHAT HAPPENS NEXT?</p><h2>After You Submit Your Application</h2><p>Admission review timelines and outcomes vary by institution and program.</p></div>
+<div class="timeline">
+<div class="time"><b>01 · SUBMITTED</b><h3>Application Received</h3><p>Check that the university has received your application and supporting documents.</p></div>
+<div class="time"><b>02 · IN REVIEW</b><h3>University Assessment</h3><p>The admissions team reviews your academic background and application materials.</p></div>
+<div class="time"><b>03 · DECISION</b><h3>Admission Outcome</h3><p>You may receive an offer, a conditional offer, a request for more information, or another decision.</p></div>
+<div class="time"><b>04 · NEXT STAGE</b><h3>Prepare for Your Studies</h3><p>If you accept an offer, follow the university's enrollment instructions and prepare for the next stage.</p></div>
+</div></section>
+
+<section class="section"><div class="section-head"><p class="eyebrow">HOW USA PROGRAM CAN HELP</p><h2>Guidance Throughout Your Application</h2><p>USA Program can help students understand their options and organize the next steps. The university remains responsible for evaluating applications and making admission decisions.</p></div>
+<div class="two">
+<article class="panel"><h3>Application Guidance</h3><ul class="checklist"><li><span class="check">✓</span>Review your university shortlist and intended program</li><li><span class="check">✓</span>Help you understand published admission requirements</li><li><span class="check">✓</span>Support document preparation and application planning</li><li><span class="check">✓</span>Help you keep track of deadlines and follow-up actions</li></ul></article>
+<article class="panel"><h3>What You Should Keep in Mind</h3><ul class="checklist"><li><span class="check">✓</span>Admission decisions are made by each university</li><li><span class="check">✓</span>Meeting minimum requirements does not guarantee admission</li><li><span class="check">✓</span>Scholarship decisions may be separate from admission</li><li><span class="check">✓</span>Visa preparation begins after the relevant admission and school documentation steps</li></ul></article>
+</div></section>
+
+<section class="cta" id="consult"><div><p class="eyebrow">READY FOR THE NEXT STEP?</p><h2>Let's Plan Your University Application.</h2><p>Tell us about your target universities, study level, and intended major. Our team can help you understand the application steps and plan what to prepare.</p></div><a class="usp-btn" href="mailto:admissions@example.com?subject=University%20Application%20Guidance">Request Application Guidance →</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_apply" model="theme.website.page">
+        <field name="view_id" ref="apply"/>
+        <field name="url">/apply</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

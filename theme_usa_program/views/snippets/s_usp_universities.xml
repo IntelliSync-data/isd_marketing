@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_usp_universities" name="USA Program Site - Universities">
+        <section class="s_usp_universities usp usp-index" data-snippet="s_usp_universities" data-name="USA Universities"><section class="soft" id="universities"><div class="wrap"><div class="head"><div class="kicker">FIND YOUR FIT</div><h2>Explore Universities in the United States</h2><p>Search and sort university options by name, study level, region, and institution type.</p></div>
+<div class="toolbar"><input id="uniSearch" placeholder="Search university or state..." oninput="filterUniversities()"/><select id="uniLevel" onchange="filterUniversities()"><option value="">All study levels</option><option>Undergraduate</option><option>Graduate</option></select><select id="uniRegion" onchange="filterUniversities()"><option value="">All regions</option><option>West</option><option>South</option><option>Midwest</option><option>Southwest</option><option>Northeast</option></select><select id="uniType" onchange="filterUniversities()"><option value="">Institution type</option><option>Public</option><option>Private</option></select></div>
+<div class="uni-grid" id="unilist"/>
+<div style="text-align:center;margin-top:28px"><a class="usp-btn" href="/choose#university-search">View All 20 Partner Universities →</a></div>
+<p class="note">Showing featured partner universities. View the full directory of 20 partner universities on the Choose page.</p></div></section></section>
+    </template>
+</odoo>

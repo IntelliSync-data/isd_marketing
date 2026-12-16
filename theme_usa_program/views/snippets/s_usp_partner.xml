@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_usp_partner" name="USA Program Site - Partner CTA">
+        <section class="s_usp_partner usp usp-index" data-snippet="s_usp_partner" data-name="USA Partner CTA"><section class="partner" id="partners"><div class="wrap partner-row"><div><div class="kicker">FOR EDUCATION PROFESSIONALS</div><h2>Grow Together with USA Program</h2><p>Are you an education center, school, study-abroad agency, or independent education consultant? Connect with us to explore partnership opportunities.</p></div><a class="usp-btn" href="/global-contacts#partners">Become a Partner →</a></div></section></section>
+    </template>
+</odoo>

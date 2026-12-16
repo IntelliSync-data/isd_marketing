@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <!-- Put the blocks in the Website Builder panel.
-
-         Odoo 18 moved this: the panel is a <snippets> element, not a div with
-         an o_panel_body inside, and every structure block names the group it
-         belongs to. A block without a group has nowhere to appear. -->
     <template id="snippets" inherit_id="website.snippets" priority="8">
         <xpath expr="//snippets[@id='snippet_structure']" position="inside">
 
-            <t t-snippet="theme_usa_program.s_usa_hero" string="USA Hero Banner" group="intro"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>hero, banner, usa, education, study abroad, headline</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_hero" string="USA Hero" group="intro"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>hero, banner, usa, headline</keywords>
             </t>
 
-            <t t-snippet="theme_usa_program.s_usa_programs" string="USA Programs" group="columns"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>programs, courses, study, catalog, usa</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_strip" string="USA Highlights Strip" group="content"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>strip, highlights, features</keywords>
             </t>
 
-            <t t-snippet="theme_usa_program.s_usa_steps" string="USA How It Works" group="content"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>steps, process, how it works, timeline, journey</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_overview" string="USA Overview" group="columns"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>overview, gateway, cards</keywords>
             </t>
 
-            <t t-snippet="theme_usa_program.s_usa_university" string="USA University Placement" group="content"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>university, placement, admission, support, college</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_universities" string="USA Universities" group="columns"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>universities, schools, search</keywords>
             </t>
 
-            <t t-snippet="theme_usa_program.s_usa_about" string="USA About Us" group="content"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>about, history, company, story, strengths</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_scholarships" string="USA Scholarships" group="columns"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>scholarships, funding</keywords>
             </t>
 
-            <t t-snippet="theme_usa_program.s_usa_quote" string="USA Quote Banner" group="text"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>quote, testimonial, banner, saying</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_programs" string="USA Programs" group="columns"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>programs, dual diploma, english, cte</keywords>
             </t>
 
-            <t t-snippet="theme_usa_program.s_usa_partners" string="USA Partner Network" group="people"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>partners, network, global, agents, schools</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_how" string="USA How It Works" group="content"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>steps, journey, process</keywords>
             </t>
 
-            <t t-snippet="theme_usa_program.s_usa_partner_cta" string="USA Partner With Us" group="contact_and_forms"
-               t-thumbnail="/theme_usa_program/static/description/icon.png">
-                <keywords>partner, cta, join, agency, call to action</keywords>
+            <t t-snippet="theme_usa_program_site.s_usp_partner" string="USA Partner CTA" group="contact_and_forms"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>partner, cta</keywords>
+            </t>
+
+            <t t-snippet="theme_usa_program_site.s_usp_contact" string="USA Contact" group="contact_and_forms"
+               t-thumbnail="/theme_usa_program_site/static/description/icon.png">
+                <keywords>contact, form, consultation</keywords>
             </t>
 
         </xpath>

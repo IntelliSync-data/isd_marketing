@@ -1,26 +1,17 @@
 # -*- coding: utf-8 -*-
 {
-    'name': 'USA Program Theme',
-    'summary': 'Website theme for US education and study-abroad programs',
+    'name': 'USA Program Site Theme',
+    'summary': 'The USA Program website: home, programs, scholarships and 20 university pages',
     'description': """
-USA Program Website Theme
-=========================
-A full website theme: picked from Website > Configuration > Theme, it
-replaces whichever theme the website was using, and picking another one
-later takes it off again. Each website carries its own theme.
+USA Program Site Theme
+======================
+The USA Program static website as an Odoo 18 website theme.
 
-* Hero banner, program catalogue, five-step "How it works"
-* American University Placement, About Us, Global Partner Network
-* Partner call to action, plus a lookup popup and guidance form
-* A home page laid out with all of the above, editable in the Builder
+* Home page made of 9 blocks, editable in the Builder
+* 32 inner pages: journey, programs, scholarships, global contacts, 20 universities
+* Its own header and footer
+* Forms are still demos and scholarship figures are sample data
     """,
-    # Both of these are load-bearing, not labels:
-    # - the theme_ prefix is what makes Odoo store every <template> here as a
-    #   theme.ir.ui.view, a pattern copied onto each website that picks the
-    #   theme, rather than a view applied to every website at once
-    # - the Theme category is what puts it in the theme picker, lets picking
-    #   another theme take this one off, and keeps its CSS and JS off the
-    #   websites that are not using it
     'category': 'Theme/Education',
     'version': '18.0.1.0.0',
     'author': 'IntelliSyncData',
@@ -28,26 +19,70 @@ later takes it off again. Each website carries its own theme.
     'license': 'LGPL-3',
     'depends': ['website'],
     'data': [
-        'views/snippets/s_usa_hero.xml',
-        'views/snippets/s_usa_programs.xml',
-        'views/snippets/s_usa_steps.xml',
-        'views/snippets/s_usa_university.xml',
-        'views/snippets/s_usa_about.xml',
-        'views/snippets/s_usa_quote.xml',
-        'views/snippets/s_usa_partners.xml',
-        'views/snippets/s_usa_partner_cta.xml',
-        'views/snippets/s_usa_modals.xml',
+        'views/snippets/s_usp_hero.xml',
+        'views/snippets/s_usp_strip.xml',
+        'views/snippets/s_usp_overview.xml',
+        'views/snippets/s_usp_universities.xml',
+        'views/snippets/s_usp_scholarships.xml',
+        'views/snippets/s_usp_programs.xml',
+        'views/snippets/s_usp_how.xml',
+        'views/snippets/s_usp_partner.xml',
+        'views/snippets/s_usp_contact.xml',
         'views/snippets/snippets.xml',
         'views/pages/homepage.xml',
+        'views/pages/layout.xml',
+        'views/pages/global_contacts.xml',
+        'views/pages/apply.xml',
+        'views/pages/choose.xml',
+        'views/pages/prepare.xml',
+        'views/pages/programs_academic_english.xml',
+        'views/pages/programs_cte.xml',
+        'views/pages/programs_dual_diploma.xml',
+        'views/pages/programs_university_pathway.xml',
+        'views/pages/scholarships_check_eligibility.xml',
+        'views/pages/scholarships_find_scholarships.xml',
+        'views/pages/scholarships_matching_results.xml',
+        'views/pages/scholarships_plan_application.xml',
+        'views/pages/universities_acdc.xml',
+        'views/pages/universities_acla.xml',
+        'views/pages/universities_adelphi.xml',
+        'views/pages/universities_au.xml',
+        'views/pages/universities_auburn.xml',
+        'views/pages/universities_dayton.xml',
+        'views/pages/universities_depaul.xml',
+        'views/pages/universities_fiu.xml',
+        'views/pages/universities_gonzaga.xml',
+        'views/pages/universities_lsu.xml',
+        'views/pages/universities_mst.xml',
+        'views/pages/universities_seattle.xml',
+        'views/pages/universities_ucf.xml',
+        'views/pages/universities_uic.xml',
+        'views/pages/universities_uis.xml',
+        'views/pages/universities_umb.xml',
+        'views/pages/universities_unr.xml',
+        'views/pages/universities_utah.xml',
+        'views/pages/universities_utsa.xml',
+        'views/pages/universities_uwyo.xml',
     ],
     'assets': {
-        # CSS custom properties read with var() at runtime, not SCSS variables
-        # Bootstrap compiles against, so they belong here and not in
-        # web._assets_primary_variables
         'web.assets_frontend': [
-            'theme_usa_program/static/src/scss/css_variables.scss',
-            'theme_usa_program/static/src/scss/theme_usa_program.scss',
-            'theme_usa_program/static/src/js/theme_usa_program.js',
+            'theme_usa_program_site/static/src/scss/css_variables.scss',
+            'theme_usa_program_site/static/src/scss/theme_usa_program_site.scss',
+            'theme_usa_program_site/static/src/scss/pages/academic-english.scss',
+            'theme_usa_program_site/static/src/scss/pages/apply.scss',
+            'theme_usa_program_site/static/src/scss/pages/check-eligibility.scss',
+            'theme_usa_program_site/static/src/scss/pages/choose.scss',
+            'theme_usa_program_site/static/src/scss/pages/cte.scss',
+            'theme_usa_program_site/static/src/scss/pages/dual-diploma.scss',
+            'theme_usa_program_site/static/src/scss/pages/find-scholarships.scss',
+            'theme_usa_program_site/static/src/scss/pages/global-contacts.scss',
+            'theme_usa_program_site/static/src/scss/pages/index.scss',
+            'theme_usa_program_site/static/src/scss/pages/matching-results.scss',
+            'theme_usa_program_site/static/src/scss/pages/plan-application.scss',
+            'theme_usa_program_site/static/src/scss/pages/prepare.scss',
+            'theme_usa_program_site/static/src/scss/pages/university-detail.scss',
+            'theme_usa_program_site/static/src/scss/pages/university-pathway.scss',
+            'theme_usa_program_site/static/src/js/theme_usa_program_site.js',
         ],
     },
     'images': [

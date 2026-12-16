@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="scholarships_plan_application" name="Scholarship Application Planner | USA Program">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure usp usp-plan-application"><section class="hero"><div class="usp-container"><p class="eyebrow">Your next step starts here</p><h1>Plan Your Scholarship Application with Confidence</h1><p>Get organized, prepare the right documents, and stay on track with your scholarship application deadlines.</p><div class="hero-points"><span>Understand each application step</span><span>Track your document checklist</span><span>Build your personal timeline</span></div></div></section>
+<div class="usp-main usp-container">
+<section><div class="section-title"><h2>Your Scholarship Application Roadmap</h2><p>Follow these steps to organize your application from research to submission.</p></div>
+<div class="roadmap">
+ <article class="road-step"><span class="num">STEP 01</span><h3>Choose Your Scholarship</h3><p>Identify opportunities that match your study goals.</p></article>
+ <article class="road-step"><span class="num">STEP 02</span><h3>Review Requirements</h3><p>Check eligibility, required documents, and deadlines.</p></article>
+ <article class="road-step"><span class="num">STEP 03</span><h3>Prepare Documents</h3><p>Gather academic, English, and personal documents.</p></article>
+ <article class="road-step"><span class="num">STEP 04</span><h3>Complete Your Application</h3><p>Complete forms and prepare essays if required.</p></article>
+ <article class="road-step"><span class="num">STEP 05</span><h3>Submit Your Application</h3><p>Submit through the official process before the deadline.</p></article>
+ <article class="road-step"><span class="num">STEP 06</span><h3>Track Your Results</h3><p>Monitor updates and respond to university requests.</p></article>
+</div></section>
+
+<section class="panel">
+ <div class="panel-head"><div><h2>Application Checklist</h2><p>Use this checklist to track the documents you may need. Requirements differ by university and scholarship.</p></div><span class="tag">Interactive checklist</span></div>
+ <div class="check-group"><h3>01 · Academic Documents</h3><div class="check-list">
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Academic Transcript<small>Official or certified academic records, as requested.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>High School Diploma / Graduation Certificate<small>If already graduated and required.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Current Enrollment Certificate<small>If you are currently enrolled.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Academic Awards &amp; Certificates<small>Include only relevant supporting achievements.</small></span></label>
+ </div></div>
+ <div class="check-group"><h3>02 · English Proficiency</h3><div class="check-list">
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>IELTS / TOEFL / Duolingo Certificate<small>Only if accepted and required by the university.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>English Test Booking / Score Report<small>Track test date or pending result if applicable.</small></span></label>
+ </div></div>
+ <div class="check-group"><h3>03 · Personal Documents</h3><div class="check-list">
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Valid Passport<small>Check validity and spelling of personal details.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Student Resume / CV<small>Education, activities, achievements, and experience.</small></span></label>
+ </div></div>
+ <div class="check-group"><h3>04 · Scholarship-Specific Documents</h3><div class="check-list">
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Personal Statement / Scholarship Essay<small>Prepare if requested by the scholarship.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Recommendation Letters<small>Confirm number, format, and submission method.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Portfolio / Work Samples<small>For programs or awards that request them.</small></span></label>
+  <label class="check-item"><input type="checkbox" class="taskcheck"/> <span>Financial Documents<small>Only for scholarships with financial-need criteria.</small></span></label>
+ </div></div>
+ <div class="progress-row"><strong id="progressText">0 of 12 items completed</strong><span id="progressPercent">0%</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"/></div>
+</section>
+
+<section style="margin:38px 0"><div class="section-title"><h2>Application Preparation Guides</h2><p>Practical guidance to help you prepare a clear and complete application.</p></div>
+<div class="tips-grid">
+ <article class="tip"><div class="icon">✎</div><h3>Writing a Personal Statement</h3><p>Understand how to communicate your goals, experiences, and motivation.</p><a href="/apply#checklist">Read Guide →</a></article>
+ <article class="tip"><div class="icon">▤</div><h3>Preparing a Strong Resume</h3><p>Organize your academic background, activities, skills, and achievements.</p><a href="/apply#checklist">Read Guide →</a></article>
+ <article class="tip"><div class="icon">✉</div><h3>Requesting Recommendation Letters</h3><p>Learn whom to ask and how to provide useful context to recommenders.</p><a href="/apply#application-steps">Read Guide →</a></article>
+ <article class="tip"><div class="icon">✓</div><h3>Meeting Scholarship Requirements</h3><p>Review criteria carefully and confirm each requirement with the provider.</p><a href="/scholarships/check-eligibility">Check Eligibility →</a></article>
+</div></section>
+
+<section class="panel"><div class="panel-head"><div><h2>Suggested Application Timeline</h2><p>A general planning example. Always follow the actual deadlines and instructions published by each scholarship provider.</p></div><span class="tag">Planning guide</span></div>
+<div class="timeline">
+ <div class="time-card"><strong>3–4 MONTHS BEFORE</strong><p>Research scholarships and review eligibility and application requirements.</p></div>
+ <div class="time-card"><strong>2–3 MONTHS BEFORE</strong><p>Request transcripts and prepare English test results and supporting documents.</p></div>
+ <div class="time-card"><strong>1–2 MONTHS BEFORE</strong><p>Draft essays, update your resume, and request recommendation letters.</p></div>
+ <div class="time-card"><strong>2–4 WEEKS BEFORE</strong><p>Review the application, confirm documents, and check submission instructions.</p></div>
+ <div class="time-card"><strong>BY THE DEADLINE</strong><p>Submit the application and save confirmation or reference details.</p></div>
+</div></section>
+
+<section class="panel"><div class="panel-head"><div><h2>My Application Planner</h2><p>Create a simple task list for a scholarship you are preparing to apply for.</p></div><span class="tag">Personal planning tool</span></div>
+<div class="planner-grid">
+ <div class="field"><label for="scholarshipName">SCHOLARSHIP NAME</label><input id="scholarshipName" placeholder="e.g. International Student Award"/></div>
+ <div class="field"><label for="universityName">UNIVERSITY</label><input id="universityName" placeholder="e.g. University of Central Florida (UCF)"/></div>
+ <div class="field"><label for="deadline">APPLICATION DEADLINE</label><input id="deadline" type="date"/></div>
+ <div class="field"><label for="intake">INTENDED INTAKE</label><select id="intake"><option value="">Select intake</option><option>Fall 2027</option><option>Spring 2028</option><option>Fall 2028</option><option>Other / Not decided</option></select></div>
+</div>
+<div class="planner-actions"><button class="primary" id="addTask">+ Add a Task</button><button class="secondary" id="savePlan">Save Plan in This Browser</button><button class="secondary" id="clearPlan">Clear Tasks</button></div>
+<div class="table-scroll"><table class="task-table"><thead><tr><th>Done</th><th>Task</th><th>Due Date</th><th>Status</th><th/></tr></thead><tbody id="taskRows"/></table></div>
+<p class="empty-note" id="emptyNote">No personal tasks yet. Add a task to start building your application plan.</p>
+<div class="progress-row"><strong id="taskProgress">0 of 0 tasks completed</strong><span id="taskPercent">0%</span></div><div class="progress-track"><div class="progress-fill" id="taskFill"/></div>
+</section>
+
+<section class="cta" id="consult"><div><h2>Need Help with Your Scholarship Application?</h2><p>Our team can help you understand application requirements and plan your next steps toward studying in the United States.</p></div><a class="primary" href="mailto:admissions@example.com?subject=Scholarship%20Application%20Support">Get Free Consultation</a></section>
+</div>
+</div>
+        </t>
+    </template>
+
+    <record id="page_scholarships_plan_application" model="theme.website.page">
+        <field name="view_id" ref="scholarships_plan_application"/>
+        <field name="url">/scholarships/plan-application</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</odoo>

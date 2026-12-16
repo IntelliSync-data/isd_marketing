@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_usp_how" name="USA Program Site - How It Works">
+        <section class="s_usp_how usp usp-index" data-snippet="s_usp_how" data-name="USA How It Works"><section id="how"><div class="wrap"><div class="head center"><div class="kicker">A CLEAR PROCESS</div><h2>Your Journey to the USA</h2><p>Three simple stages to help you understand the overall process.</p></div><div class="steps">
+<div class="step"><img class="step-img" src="/theme_usa_program_site/static/src/img/campus-main-building.jpg" alt="University campus buildings"/><div class="step-content"><b>STEP 01</b><h3>Choose</h3><p>Explore universities, programs, locations, tuition, and scholarship opportunities.</p><a class="link" href="/choose">Learn more →</a></div></div>
+<div class="step"><img class="step-img" src="/theme_usa_program_site/static/src/img/application-documents.jpg" alt="Student preparing application documents"/><div class="step-content"><b>STEP 02</b><h3>Apply</h3><p>Prepare your documents and follow the university's admission process.</p><a class="link" href="/apply">Learn more →</a></div></div>
+<div class="step"><img class="step-img" src="/theme_usa_program_site/static/src/img/campus-walkway.jpg" alt="University campus walkway"/><div class="step-content"><b>STEP 03</b><h3>Prepare</h3><p>Plan for visa steps, travel, and your transition to studying in the United States.</p><a class="link" href="/prepare">Learn more →</a></div></div>
+</div></div></section></section>
+    </template>
+</odoo>

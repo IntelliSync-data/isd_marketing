@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="s_usp_hero" name="USA Program Site - Hero">
+        <section class="s_usp_hero usp usp-index" data-snippet="s_usp_hero" data-name="USA Hero"><section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">EXPLORE · PREPARE · ACHIEVE</div><h1>Your Future in the USA Starts Here.</h1><p>Explore U.S. universities, discover scholarship opportunities, and find an educational pathway that matches your goals.</p><div class="actions"><a class="usp-btn" style="background:white;color:var(--usp-navy)" href="#universities">Explore Universities →</a><a class="usp-btn outline" href="#contact">Get Free Consultation</a></div></div></div></section></section>
+    </template>
+</odoo>
