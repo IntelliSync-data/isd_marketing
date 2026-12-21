@@ -20,7 +20,7 @@ Theme The IELTS Workshop (TIW) for Odoo 18 & 19 Website Builder:
 - Tương thích 100% Bootstrap 5.3 và OWL 2 trên Odoo 18.0 & 19.0
     """,
     'category': 'Theme/Education',
-    'version': '18.0.1.0.0',
+    'version': '19.0.1.0.0',
     'license': 'LGPL-3',
     'author': 'The IELTS Workshop',
     'website': 'https://theieltsworkshop.com',

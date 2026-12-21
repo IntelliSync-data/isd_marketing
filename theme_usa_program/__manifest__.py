@@ -13,7 +13,7 @@ The USA Program static website as an Odoo 18 website theme.
 * Forms are still demos and scholarship figures are sample data
     """,
     'category': 'Theme/Education',
-    'version': '18.0.1.0.0',
+    'version': '19.0.1.0.0',
     'author': 'IntelliSyncData',
     'website': 'https://intellisyncdata.com',
     'license': 'LGPL-3',

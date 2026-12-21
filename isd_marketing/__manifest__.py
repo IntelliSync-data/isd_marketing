@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'ISD Marketing',
-    'version': '18.0.1.0.0',
+    'version': '19.0.1.0.0',
     'category': 'ISD Modules',
     'summary': 'Add Custom HTML Code template for Email Marketing',
     'description': """
@@ -13,8 +13,7 @@ Adds a new email template type that allows you to write custom HTML code directl
 Features:
 ---------
 * "HTML Code" template in Email Marketing designer
-* Write your own HTML code with live preview
-* Same interface as other templates (Plain Text, Newsletter, etc.)
+* Code View button (</>) without debug mode: write the HTML of the mailing directly
     """,
     'author': 'ISD Development Team',
     'website': 'https://intellisyncdata.com',
@@ -24,13 +23,10 @@ Features:
     ],
     'data': [
         'views/email_templates.xml',
-        'views/snippet_options.xml',
     ],
     'assets': {
-        'web_editor.assets_wysiwyg': [
-            'isd_marketing/static/src/js/snippet_options.js',
-            'isd_marketing/static/src/scss/html_editor.scss',
-            'isd_marketing/static/src/xml/html_editor_dialog.xml',
+        'web.assets_backend': [
+            'isd_marketing/static/src/js/code_view.js',
         ],
     },
     'installable': True,

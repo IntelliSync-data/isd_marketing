@@ -12,7 +12,7 @@ _logger = logging.getLogger(__name__)
 class MarketingTemplateController(http.Controller):
     """Controller for marketing template operations"""
 
-    @http.route('/marketing_template/render', type='json', auth='user', methods=['POST'])
+    @http.route('/marketing_template/render', type='jsonrpc', auth='user', methods=['POST'])
     def render_template(self, template_id, data=None):
         """
         Render a template with given data
@@ -65,7 +65,7 @@ class MarketingTemplateController(http.Controller):
         try:
             template = request.env['marketing.template'].browse(template_id)
             if not template.exists():
-                return request.not_found()
+                raise request.not_found()
 
             sample_data = template._get_sample_data()
             rendered_content = template.render_template(sample_data)
@@ -375,14 +375,14 @@ class MediaLibraryController(http.Controller):
         try:
             media = request.env['media.library'].sudo().browse(media_id)
             if not media.exists():
-                return request.not_found()
+                raise request.not_found()
 
             if media.storage_method != 'local':
                 # Redirect to S3 URL
                 return request.redirect(media.url)
 
             if not media.file_data:
-                return request.not_found()
+                raise request.not_found()
 
             # Decode file data
             file_content = base64.b64decode(media.file_data)
@@ -398,7 +398,7 @@ class MediaLibraryController(http.Controller):
 
         except Exception as e:
             _logger.exception(f"Error serving media {media_id}")
-            return request.not_found()
+            raise request.not_found()
 
     @http.route('/media/upload_multiple', type='http', auth='user', methods=['POST'], csrf=False)
     def upload_multiple_media(self, **kwargs):

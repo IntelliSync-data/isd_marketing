@@ -22,7 +22,7 @@ later takes it off again. Each website carries its own theme.
     #   another theme take this one off, and keeps its CSS and JS off the
     #   websites that are not using it
     'category': 'Theme/Education',
-    'version': '18.0.1.0.0',
+    'version': '19.0.1.0.0',
     'author': 'IntelliSyncData',
     'website': 'https://intellisyncdata.com',
     'license': 'LGPL-3',

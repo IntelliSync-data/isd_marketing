@@ -14,7 +14,7 @@
                 <field name="storage_method"/>
                 <field name="file_size"/>
                 <templates>
-                    <t t-name="kanban-box">
+                    <t t-name="card">
                         <div class="oe_kanban_card oe_kanban_global_click" style="width: 200px;">
                             <div class="o_kanban_image" style="height: 150px; overflow: hidden; background: #f5f5f5; display: flex; align-items: center; justify-content: center;">
                                 <t t-if="record.file_type.raw_value == 'image'">
@@ -142,7 +142,7 @@
                 <filter string="Last 7 Days" name="filter_week" domain="[('upload_date', '&gt;=', (context_today() - datetime.timedelta(days=7)).strftime('%Y-%m-%d'))]"/>
                 <filter string="This Month" name="filter_month" domain="[('upload_date', '&gt;=', (context_today().replace(day=1)).strftime('%Y-%m-%d'))]"/>
 
-                <group expand="0" string="Group By">
+                <group>
                     <filter string="File Type" name="group_type" context="{'group_by': 'file_type'}"/>
                     <filter string="Storage Method" name="group_storage" context="{'group_by': 'storage_method'}"/>
                     <filter string="Upload Date" name="group_date" context="{'group_by': 'upload_date:month'}"/>
